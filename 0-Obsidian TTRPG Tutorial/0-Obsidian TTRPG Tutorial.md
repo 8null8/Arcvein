@@ -1,3 +1,7 @@
+---
+image: Pasted image 20250824104245.png
+---
+
 # Tutorials
 
 www.obsidianttrpgtutorials.com is the home for all my tutorials and templates. 
@@ -15,14 +19,14 @@ www.obsidianttrpgtutorials.com is the home for all my tutorials and templates.
 
 # Content
 
-This vault does not contain content. It does however contain instructions to obtain the content. Follow the bouncing ball and you will soon be on your way. The notes contained often contain hidden comments. If you open the note in Source mode you will find the comments between the `%%` and `%%`.
+This vault does not contain and specific TTRPG content. It does however contain instructions to obtain the content. Follow the bouncing ball and you will soon be on your way. The notes contained often contain hidden comments. If you open the note in Source mode you will find the comments between the `%%` and `%%`.
 
 ## Tutorials
 www.obsidianttrpgtutorials.com is the home for all my tutorials and templates.
 
 ## Patreon Vault
 This vault is designed as a foundation for people wanting some help on their Obsidian journey.
-Download the vault from [HERE](https://github.com/ObsidianTTRPGProject/ObsidianTTRPGVault/archive/refs/heads/main.zip). 
+Download the vault from [HERE](https://www.patreon.com/posts/patreon-vault-131144103). 
 Extract it onto your PC and within Obsidian.md; create a new Vault from an existing folder and select the folder you downloaded. 
 You will need to enable plugins. 
 
@@ -45,7 +49,12 @@ I use templates for more than just note templates. I create a lot of `note compo
 There are two different ways to trigger a Template. 
 - **Insert Default Template** - `Alt+T` - I primarily use these. 
 - **Insert Templater Template** - `Alt+E` - This is used to trigger advanced templates. If you look in the left bar, there is a COG icon at the top with some buttons on that pane. Those buttons are used to Trigger Templater Templates. These are much more advanced and can move the note, rename the note, etc. These templates do not trigger correctly if you use the default template hotkey. 
-  
+
+The World Building Templates need to be configured using the buttons found on the [[Home]] tab. 
+Learn more about those templates here: 
+[[Template Design]]
+[[Template Explained]]
+
 > [!NOTE] Note
 > You don't need templates for Callouts anymore. Simply right click in a note and select `Ìnsert > Callout`. From there you can right click the callout title to change the type of callout. 
 

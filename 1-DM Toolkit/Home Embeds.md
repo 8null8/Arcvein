@@ -1,8 +1,12 @@
 # Party
 
+- `BUTTON[button_player]` – Create a new Player Character note
+
 ```base
 formulas:
   Untitled: ""
+  TestForm: ""
+  Untitled 2: char_age.
 properties:
   property.char_race:
     displayName: Race
@@ -22,13 +26,28 @@ properties:
     displayName: Player Name
   property.level:
     displayName: Level
+  note.char_status:
+    displayName: Character Status
+  note.char_race:
+    displayName: Race
+  note.char_gender:
+    displayName: Gender
+  note.char_items:
+    displayName: Items
+  note.char_age:
+    displayName: Age
+  note.level:
+    displayName: Level
+  note.char_class:
+    displayName: Class
 views:
-  - type: table
+  - type: cards
     name: Party Members
     filters:
       and:
-        - tags == ["Category/Player"]
+        - tags.contains("Category/Player")
         - file.folder != "z_Templates/World Builder Templates"
+        - file.folder == "1-Party/Mysteries of the Deep"
     order:
       - file.name
       - Player
@@ -38,7 +57,27 @@ views:
       - char_status
       - char_class
       - char_age
-      - char_items
+    image: note.image
+  - type: table
+    name: Party View - Tables
+    filters:
+      and:
+        - tags.contains("Category/Player")
+        - file.folder != "z_Templates/World Builder Templates"
+        - file.folder == "1-Party/Example Party 1"
+    order:
+      - file.name
+      - Player
+      - char_race
+      - char_gender
+      - level
+      - char_status
+      - char_class
+      - char_age
+    sort:
+      - property: file.name
+        direction: ASC
+    image: note.image
 
 ```
 
@@ -46,34 +85,43 @@ views:
 
 #### Player Elements
 
-`BUTTON[button_player]`
-
-`BUTTON[newJournal]` 
+- `BUTTON[button_player]` – Create a new Player Character note
+    
+- `BUTTON[button_journal]` – Start a new Journal Entry for a Player or Session
+    
 
 ---
+
 #### World Elements
 
- `BUTTON[button_region]` 
- 
- `BUTTON[button_hub]`  - Places where people live - Cities, Towns, Villages, Hamlets, Encampment, Keeps, Fortresses, Strongholds.
- 
- `BUTTON[button_place]`  - 
- 
- `BUTTON[button_pointofinterest]` - Places that can be explored (dungeons, ruins, etc).
-
-`BUTTON[button_person]`  
-
-`BUTTON[button_group]` - Groups of people and power - religious, cults, guilds, military
-
-`BUTTON[button_quest]`  
-
-`BUTTON[button_item]`  
-
----
-
-#### Mechanical Elements
-
-`BUTTON[button_item]`
+- `BUTTON[button_galaxy]` – Create a new Galaxy – the largest cosmic structure in your universe
+    
+- `BUTTON[button_starsystem]` – Create a new Star System – a sun and its orbiting bodies
+    
+- `BUTTON[button_planet]` – Create a new Planet – a world within a star system
+    
+- `BUTTON[button_continent]` – Create a new Continent – a major landmass on a planet
+    
+- `BUTTON[button_region]` – Create a new Region – a local area within a continent (political, geographic, or cultural)
+    
+- `BUTTON[button_species]` – Define a new Sapient Species – intelligent inhabitants of your world
+    
+- `BUTTON[button_hub]` `BUTTON[button_hub_district]` – Create a new Hub – populated places like Cities, Towns, Villages, Hamlets, Encampments, Keeps, Fortresses, Strongholds
+    
+- `BUTTON[button_district]` – Create a new District – Districts form area's within Hubs. 
+    
+- `BUTTON[button_place]` – Create a new Place – natural or constructed locations like mountains, ruins, temples
+    
+- `BUTTON[button_pointofinterest]` – Create a new Point of Interest – explorable sites like dungeons, ruins, crash sites, shrines
+    
+- `BUTTON[button_person]` – Create a new Person – an individual NPC or character in the world
+    
+- `BUTTON[button_group]` – Create a new Group – organizations like cults, guilds, factions, military orders
+    
+- `BUTTON[button_quest]` – Create a new Quest – assignable tasks, missions, or narrative arcs
+    
+- `BUTTON[button_item]` – Create a new Item – gear, artifacts, treasures, relics, or magical items
+    
 
 # Recently Modified
 
@@ -92,26 +140,28 @@ views:
       - file.ctime
       - file.mtime
       - obsidianUIMode
+    sort:
+      - property: MyCategory
+        direction: DESC
+      - property: file.mtime
+        direction: DESC
+      - property: file.ctime
+        direction: ASC
+      - property: file.folder
+        direction: DESC
+      - property: formula.Untitled 2
+        direction: DESC
+      - property: property.MyCategory
+        direction: ASC
+      - property: property.Status
+        direction: DESC
+    limit: 10
     columnSize:
       file.name: 177
       property.MyContainer: 189
       property.MyCategory: 175
       file.folder: 273
       file.ctime: 170
-    sort:
-      - column: file.mtime
-        direction: DESC
-      - column: file.ctime
-        direction: ASC
-      - column: file.folder
-        direction: DESC
-      - column: formula.Untitled 2
-        direction: DESC
-      - column: property.MyCategory
-        direction: ASC
-      - column: property.Status
-        direction: DESC
-    limit: 10
   - type: table
     name: Regions
     filters:
@@ -124,16 +174,16 @@ views:
       - file.folder
       - file.ctime
       - file.mtime
+    sort:
+      - property: property.Status
+        direction: DESC
+    limit: 10
     columnSize:
       file.name: 177
       property.MyContainer: 244
       property.MyCategory: 175
       file.folder: 273
       file.ctime: 208
-    sort:
-      - column: property.Status
-        direction: DESC
-    limit: 10
   - type: table
     name: Hubs
     filters:
@@ -146,18 +196,18 @@ views:
       - file.folder
       - file.ctime
       - file.mtime
+    sort:
+      - property: file.name
+        direction: DESC
+      - property: property.Status
+        direction: DESC
+    limit: 10
     columnSize:
       file.name: 177
       property.MyContainer: 244
       property.MyCategory: 175
       file.folder: 273
       file.ctime: 208
-    sort:
-      - column: file.name
-        direction: DESC
-      - column: property.Status
-        direction: DESC
-    limit: 10
   - type: table
     name: Places
     filters:
@@ -170,18 +220,18 @@ views:
       - file.folder
       - file.ctime
       - file.mtime
+    sort:
+      - property: file.name
+        direction: DESC
+      - property: property.Status
+        direction: DESC
+    limit: 10
     columnSize:
       file.name: 177
       property.MyContainer: 244
       property.MyCategory: 175
       file.folder: 273
       file.ctime: 208
-    sort:
-      - column: file.name
-        direction: DESC
-      - column: property.Status
-        direction: DESC
-    limit: 10
   - type: table
     name: Places of Interest
     filters:
@@ -194,16 +244,16 @@ views:
       - file.folder
       - file.ctime
       - file.mtime
+    sort:
+      - property: property.Status
+        direction: DESC
+    limit: 10
     columnSize:
       file.name: 177
       property.MyContainer: 244
       property.MyCategory: 175
       file.folder: 273
       file.ctime: 208
-    sort:
-      - column: property.Status
-        direction: DESC
-    limit: 10
   - type: table
     name: People
     filters:
@@ -216,16 +266,16 @@ views:
       - file.folder
       - file.ctime
       - file.mtime
+    sort:
+      - property: property.Status
+        direction: DESC
+    limit: 10
     columnSize:
       file.name: 177
       property.MyContainer: 154
       property.MyCategory: 175
       file.folder: 273
       file.ctime: 208
-    sort:
-      - column: property.Status
-        direction: DESC
-    limit: 10
   - type: table
     name: Groups
     filters:
@@ -238,20 +288,20 @@ views:
       - file.folder
       - file.ctime
       - file.mtime
+    sort:
+      - property: file.ctime
+        direction: ASC
+      - property: file.name
+        direction: ASC
+      - property: property.Status
+        direction: DESC
+    limit: 10
     columnSize:
       file.name: 177
       property.MyContainer: 244
       property.MyCategory: 175
       file.folder: 273
       file.ctime: 208
-    sort:
-      - column: file.ctime
-        direction: ASC
-      - column: file.name
-        direction: ASC
-      - column: property.Status
-        direction: DESC
-    limit: 10
   - type: table
     name: Quests
     filters:
@@ -264,16 +314,16 @@ views:
       - file.folder
       - file.ctime
       - file.mtime
+    sort:
+      - property: property.Status
+        direction: DESC
+    limit: 10
     columnSize:
       file.name: 177
       property.MyContainer: 244
       property.MyCategory: 175
       file.folder: 273
       file.ctime: 208
-    sort:
-      - column: property.Status
-        direction: DESC
-    limit: 10
   - type: table
     name: Session Journals
     filters:
@@ -286,18 +336,18 @@ views:
       - file.folder
       - file.ctime
       - file.mtime
+    sort:
+      - property: file.name
+        direction: ASC
+      - property: property.Status
+        direction: DESC
+    limit: 10
     columnSize:
       file.name: 177
       property.MyContainer: 244
       property.MyCategory: 175
       file.folder: 273
       file.ctime: 208
-    sort:
-      - column: file.name
-        direction: ASC
-      - column: property.Status
-        direction: DESC
-    limit: 10
 
 ```
 
@@ -306,8 +356,22 @@ views:
 
 # Session Journals
 
+- `BUTTON[button_journal]` – Start a new Journal Entry for a Player or Session
+
 ```base
 views:
+  - type: cards
+    name: Journals - Vards
+    filters:
+      and:
+        - file.folder == "1-Session Journals"
+    order:
+      - file.name
+      - Status
+      - players
+      - sessionRoster
+    limit: 15
+    image: note.image
   - type: table
     name: Session Journals
     filters:

@@ -3,13 +3,13 @@ obsidianUIMode: preview
 ---
 
 > [!cards|4]
-> **[[Island of Screams]]**
+> **[[Test Continent]]**
 > ![[The Island of Screams.jpg\|sban htiny ctr]]
 > 
 > **[[Journey Board]]**
 > [![[JourneyBoard.png\|sban htiny ctr]]](Journey%20Board)
 >
-> **[[City of Trade]]**
+> **[[Test City]]**
 > ![[AdventureIcon.png\|sban htiny ctr]]
 > 
 > **[[Example Party 1]]**
