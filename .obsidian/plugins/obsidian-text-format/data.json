@@ -1,10 +1,11 @@
 {
   "manifest": {
-    "version": "3.1.0"
+    "version": "3.3.3"
   },
   "MergeParagraph_Newlines": true,
   "MergeParagraph_Spaces": true,
   "LowercaseFirst": true,
+  "TitleCaseExpandSelection": false,
   "RemoveBlanksWhenChinese": false,
   "ZoteroNoteRegExp": "“(?<text>.*)” \\((?<item>.*?)\\) \\(\\[pdf\\]\\((?<pdf_url>.*?)\\)\\)",
   "ZoteroNoteTemplate": "{text} [🔖]({pdf_url})",
@@ -117,14 +118,15 @@
   "debugMode": false,
   "headingLevelMin": 0,
   "calloutTypeDecider": "previous-content",
+  "formatOnSaveSettings": {
+    "enabled": false,
+    "commandsString": ""
+  },
+  "MultilineBulletPaste": false,
   "customReplaceBuiltIn": [
     "remove-trailing-spaces",
     "remove-blank-line",
     "add-line-break",
     "split-lines-by-blank"
-  ],
-  "formatOnSaveSettings": {
-    "enabled": false,
-    "commandsString": ""
-  }
+  ]
 }

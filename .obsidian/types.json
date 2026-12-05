@@ -36,6 +36,8 @@
     "leader": "text",
     "MyContainer": "multitext",
     "excalidraw-embed-md": "checkbox",
-    "excalidraw-export-internal-links": "checkbox"
+    "excalidraw-export-internal-links": "checkbox",
+    "excalidraw-anchors": "multitext",
+    "excalidraw-thumbnail": "text"
   }
 }

@@ -4,8 +4,8 @@
       "value": 0
     },
     "din_health": {
-      "current": 15,
-      "temporary": 2,
+      "current": 32,
+      "temporary": 0,
       "hitdiceUsed": 0,
       "deathSaveSuccesses": 0,
       "deathSaveFailures": 0

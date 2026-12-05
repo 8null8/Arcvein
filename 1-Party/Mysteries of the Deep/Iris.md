@@ -3,7 +3,7 @@ aliases:
   - Bob
 tags:
   - Category/Player
-Player: Bob
+Player:
 Role: Player
 level: 3
 hp: 50

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-DM Toolkit/Home.md",
+                "file": "1-Party/Mysteries of the Deep/Pentasa.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Home"
+              "title": "Pentasa"
             }
           }
         ]
@@ -190,8 +190,8 @@
             "state": {
               "type": "initiative-tracker-view",
               "state": {},
-              "icon": "initiative-tracker",
-              "title": "Initiative Tracker"
+              "icon": "lucide-ghost",
+              "title": "initiative-tracker-view"
             }
           },
           {
@@ -200,8 +200,8 @@
             "state": {
               "type": "MAIN_VIEW",
               "state": {},
-              "icon": "srt-ribbon",
-              "title": "Solo RPG Toolkit"
+              "icon": "lucide-ghost",
+              "title": "MAIN_VIEW"
             }
           },
           {
@@ -210,8 +210,8 @@
             "state": {
               "type": "initiative-tracker-view",
               "state": {},
-              "icon": "initiative-tracker",
-              "title": "Initiative Tracker"
+              "icon": "lucide-ghost",
+              "title": "initiative-tracker-view"
             }
           },
           {
@@ -220,8 +220,8 @@
             "state": {
               "type": "DICE_ROLLER_VIEW",
               "state": {},
-              "icon": "dices",
-              "title": "Dice Tray"
+              "icon": "lucide-ghost",
+              "title": "DICE_ROLLER_VIEW"
             }
           },
           {
@@ -335,9 +335,29 @@
               "icon": "dices",
               "title": "Dice Tray"
             }
+          },
+          {
+            "id": "6f358030d8187c03",
+            "type": "leaf",
+            "state": {
+              "type": "initiative-tracker-view",
+              "state": {},
+              "icon": "initiative-tracker",
+              "title": "Initiative Tracker"
+            }
+          },
+          {
+            "id": "9e89a50d70c98a3c",
+            "type": "leaf",
+            "state": {
+              "type": "DICE_ROLLER_VIEW",
+              "state": {},
+              "icon": "dices",
+              "title": "Dice Tray"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 9
       }
     ],
     "direction": "horizontal",
@@ -365,20 +385,33 @@
       "obsidian-leaflet-plugin:Open Leaflet Map": false,
       "pexels-banner:🚩 Pixel Banner Menu": false,
       "templater-obsidian:Templater": false,
-      "modalforms:Edit forms": false,
-      "github-sync:Sync with Remote": false
+      "modalforms:Edit forms": false
     }
   },
   "active": "e0295b88d3a0eb39",
   "lastOpenFiles": [
+    "1-DM Toolkit/Home.md",
+    "1-Party/Mysteries of the Deep/Pentasa.md",
+    "1-Party/Mysteries of the Deep/Iris.md",
+    "2-Campaign/Bailey Campain/Characters/Grimmel.md",
+    "2-Campaign/Bailey Campain/Curse-of-Strahd-Reloaded-main/Act I - Into the Mists/Arc B - Welcome to Barovia.md",
+    "2-Campaign/Bailey Campain/Curse-of-Strahd-Reloaded-main/Act I - Into the Mists/Arc A - Escape From Death House.md",
+    "2-Campaign/Bailey Campain/Curse-of-Strahd-Reloaded-main/Act I - Into the Mists/Act I Summary.md",
+    "2-Campaign/Bailey Campain/Curse-of-Strahd-Reloaded-main/Act I - Into the Mists/Act I Plot Map.canvas",
+    "2-Campaign/Bailey Campain/Curse-of-Strahd-Reloaded-main/_other/templates/combat.md",
+    "2-Campaign/Bailey Campain/Curse-of-Strahd-Reloaded-main/Act II - The Shadowed Town/Act II Summary.md",
+    "2-Campaign/Bailey Campain/Curse-of-Strahd-Reloaded-main/images/Abbot_copy.png",
+    "2-Campaign/Bailey Campain/Curse-of-Strahd-Reloaded-main/images/Amber Shard.png",
+    "2-Campaign/Bailey Campain/Curse-of-Strahd-Reloaded-main/images/Amber_Constructs__Sarcophagi.png",
+    "2-Campaign/Bailey Campain/Curse-of-Strahd-Reloaded-main/images/Ana_Phase_2.png",
+    "2-Campaign/Bailey Campain/Curse-of-Strahd-Reloaded-main/Act I - Into the Mists/Arc C - Into the Valley.md",
+    "2-Campaign/The Corrupted Ones/The Corrupted Ones.md",
     "1-Party/Mysteries of the Deep/Grimmel.md",
     "1-Session Journals/10-24-26 Mysteries of the Deep.md",
     "1-Session Journals/10-03-26 Bailey Campaign.md",
-    "1-DM Toolkit/Home.md",
     "README.md",
     "1-Party/Mysteries of the Deep/Samhein.md",
     "1-Party/Mysteries of the Deep/Rune.md",
-    "1-Party/Mysteries of the Deep/Iris.md",
     "1-Session Journals/09-12-26 Bailey Campaign.md",
     "2-Campaign/Quests/Quests.md",
     "0-Obsidian TTRPG Tutorial/0-Obsidian TTRPG Tutorial.md",
@@ -393,21 +426,8 @@
     "1-DM Toolkit/Map Calculator.md",
     "1-DM Toolkit/Vault Report.md",
     "0-Scratch Notes/Random Dungeon.md",
-    "0-Scratch Notes/Add Random Notes Here.md",
-    "1-DM Toolkit/the-six-abilities-ability-descriptions-xphb.md",
-    "1-Session Journals/08-22-26 Bailey Campaign.md",
-    "3-Mechanics/CLI/CLI.md",
-    "1-DM Toolkit/DnD5e-DM Screen-2024.md",
-    "1-DM Toolkit/DnD5e-SideScreen-2024.md",
-    "1-DM Toolkit/DnD5e-DM Screen-2014.md",
-    "1-DM Toolkit/PF2e-DM Screen.md",
-    "1-DM Toolkit/Journey Board.md",
     "1-Party/Mysteries of the Deep",
     "z_Assets/Fighter Gemmy.png",
-    "z_Assets/Map_District_Placeholder.png",
-    "z_Assets/Example_AsteroidField.png",
-    "z_Assets/download 1.gif",
-    "z_Assets/DnD5e-SideScreen-20240405084646428.webp",
     "ZoomMap/SVGs/rpg-awesome/rpg-awesome-raw-master/LICENSE",
     "ZoomMap/SVGs/rpg-awesome/rpg-awesome-raw-master/Font",
     "ZoomMap/SVGs/rpg-awesome/rpg-awesome-raw-master",

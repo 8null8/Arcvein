@@ -2,11 +2,7 @@
   "devMode": false,
   "ignoreCodeBlockRestrictions": true,
   "preferredDateFormat": "YYYY-MM-DD",
-  "firstWeekday": {
-    "index": 1,
-    "name": "Monday",
-    "shortName": "Mo"
-  },
+  "firstWeekday": "Monday",
   "syncInterval": 200,
   "enableJs": true,
   "viewFieldDisplayNullAsEmpty": false,
@@ -51,7 +47,7 @@
     },
     {
       "name": "template-person-class",
-      "declaration": "INPUT[inlineSelect(option(Artificer), option(Barbarian), option(Bard), option(Cleric), option(Druid), option(Fighter), option(Monk), option(Paladin), option(Ranger), option(Rogue), option(Sorcerer), option(Warlock), option(Wizard))]"
+      "declaration": "INPUT[inlineSelect(option(Artificer), option(Barbarian), option(Bard), option(Cleric), option(Druid), option(Fighter), option(Monk), option(Paladin), \noption(Pugilist),\noption(Ranger), option(Rogue), option(Sorcerer), option(Warlock), option(Wizard))]"
     },
     {
       "name": "template-district-category",
@@ -86,8 +82,8 @@
         {
           "type": "templaterCreateNote",
           "templateFile": "z_Templates/World Builder Templates/Template-Person.md",
-          "fileName": "NewNPC",
           "folderPath": "2-World/People",
+          "fileName": "NewNPC",
           "openNote": true
         }
       ],
@@ -103,8 +99,8 @@
         {
           "type": "templaterCreateNote",
           "templateFile": "z_Templates/World Builder Templates/Template-Hub.md",
-          "fileName": "NewHub",
           "folderPath": "2-World/Hubs",
+          "fileName": "NewHub",
           "openNote": true
         }
       ],
@@ -120,8 +116,8 @@
         {
           "type": "templaterCreateNote",
           "templateFile": "z_Templates/World Builder Templates/Template-Journal.md",
-          "fileName": "NewJournal",
           "folderPath": "1-Session Journals",
+          "fileName": "NewJournal",
           "openNote": true
         }
       ],
@@ -137,8 +133,8 @@
         {
           "type": "templaterCreateNote",
           "templateFile": "z_Templates/World Builder Templates/Template-Group.md",
-          "fileName": "NewGroup",
           "folderPath": "2-World/Groups",
+          "fileName": "NewGroup",
           "openNote": true
         }
       ],
@@ -154,8 +150,8 @@
         {
           "type": "templaterCreateNote",
           "templateFile": "z_Templates/World Builder Templates/Template-Item.md",
-          "fileName": "NewItem",
           "folderPath": "3-Mechanics/Items",
+          "fileName": "NewItem",
           "openNote": true
         }
       ],
@@ -357,8 +353,8 @@
         {
           "type": "templaterCreateNote",
           "templateFile": "z_Templates/World Builder Templates/Template-District.md",
-          "fileName": "NewDistrict",
           "folderPath": "2-World/Districts",
+          "fileName": "NewDistrict",
           "openNote": true
         }
       ],
@@ -374,8 +370,8 @@
         {
           "type": "templaterCreateNote",
           "templateFile": "z_Templates/World Builder Templates/Template-Hub (with districts).md",
-          "fileName": "NewHubWithDistrict",
           "folderPath": "2-World/Hubs",
+          "fileName": "NewHubWithDistrict",
           "openNote": true
         }
       ],
