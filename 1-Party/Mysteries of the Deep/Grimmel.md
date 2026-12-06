@@ -5,8 +5,8 @@ tags:
 Player: Hernan
 Role: Player
 level: 3
-hp: 21
-max_hp: 21
+hp: 25
+max_hp: 25
 ac: 15
 modifier: 2
 pasperc: 11
@@ -18,7 +18,7 @@ PlayerKnownLanguages:
 faction_standing:
   Faction Name 1: 1
   Faction Name 3: 3
-char_race: Orc
+char_race: Half-Orc
 char_class: Rogue
 char_gender: Male
 char_status: Alive

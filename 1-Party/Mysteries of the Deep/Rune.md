@@ -6,9 +6,9 @@ tags:
 Player: Bob
 Role: Player
 level: 3
-hp: 50
-max_hp: 71
-ac: 80
+hp: 32
+max_hp: 32
+ac: 14
 modifier: 2
 pasperc: 13
 Status: Active
@@ -19,9 +19,9 @@ PlayerKnownLanguages:
 faction_standing:
   Faction Name 1: 1
   Faction Name 3: 3
-char_race: Human
-char_class:
-char_gender: Male
+char_race: Tiefling
+char_class: Druid
+char_gender: Female
 char_status: Alive
 char_age: Young Adult
 char_items: []

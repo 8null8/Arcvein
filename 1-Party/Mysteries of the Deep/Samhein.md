@@ -6,9 +6,9 @@ tags:
 Player: Bob
 Role: Player
 level: 3
-hp: 50
-max_hp: 71
-ac: 80
+hp: 41
+max_hp: 41
+ac: 14
 modifier: 2
 pasperc: 13
 Status: Active
@@ -20,7 +20,7 @@ faction_standing:
   Faction Name 1: 1
   Faction Name 3: 3
 char_race: Human
-char_class:
+char_class: Ranger
 char_gender: Male
 char_status: Alive
 char_age: Young Adult
