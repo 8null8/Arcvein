@@ -1,25 +1,36 @@
 {
   "players": [
     {
-      "note": "Test",
-      "path": "1-Party/Test.md",
-      "name": "Test",
-      "ac": 66,
-      "hp": 60,
-      "level": 11,
+      "note": "Grimmel",
+      "path": "1-Party/Mysteries of the Deep/Grimmel.md",
+      "name": "Grimmel",
+      "ac": 15,
+      "hp": 21,
+      "level": 3,
+      "modifier": 2,
+      "player": true
+    },
+    {
+      "note": "Pentasa",
+      "path": "1-Party/Mysteries of the Deep/Pentasa.md",
+      "name": "Pentasa",
+      "ac": 14,
+      "hp": 32,
+      "level": 3,
       "modifier": 2,
       "player": true
     }
   ],
   "parties": [
     {
-      "name": "Test Party",
+      "name": "Mysteries of the Deep",
       "players": [
-        "Test"
+        "Grimmel",
+        "Pentasa"
       ]
     }
   ],
-  "defaultParty": "Test Party",
+  "defaultParty": "Mysteries of the Deep",
   "statuses": [
     {
       "name": "Blinded",
@@ -118,100 +129,57 @@
   "state": {
     "creatures": [
       {
-        "name": "Goblin",
-        "initiative": 16,
-        "static": false,
-        "modifier": 2,
-        "hp": 5,
-        "currentMaxHP": 5,
-        "cr": "1/4",
-        "ac": 15,
-        "currentAC": 15,
-        "id": "ID_1ad879e9bb4b",
-        "currentHP": 5,
-        "tempHP": 0,
-        "status": [],
-        "enabled": true,
-        "xp": 25,
-        "active": false,
-        "hidden": false,
-        "friendly": false,
-        "hit_dice": "2d6",
-        "rollHP": false
-      },
-      {
-        "name": "Goblin",
-        "initiative": 13,
-        "static": false,
-        "modifier": 2,
-        "hp": 5,
-        "currentMaxHP": 5,
-        "cr": "1/4",
-        "ac": 15,
-        "currentAC": 15,
-        "id": "ID_9a683bf958a8",
-        "currentHP": 5,
-        "tempHP": 0,
-        "status": [],
-        "enabled": true,
-        "xp": 25,
-        "active": false,
-        "hidden": false,
-        "friendly": false,
-        "hit_dice": "2d6",
-        "rollHP": false
-      },
-      {
-        "name": "Goblin",
-        "initiative": 8,
-        "static": false,
-        "modifier": 2,
-        "hp": 5,
-        "currentMaxHP": 5,
-        "cr": "1/4",
-        "ac": 15,
-        "currentAC": 15,
-        "id": "ID_78884a387afa",
-        "currentHP": 5,
-        "tempHP": 0,
-        "status": [],
-        "enabled": true,
-        "xp": 25,
-        "active": false,
-        "hidden": false,
-        "friendly": false,
-        "hit_dice": "2d6",
-        "rollHP": false
-      },
-      {
-        "name": "Test",
+        "name": "Grimmel",
         "initiative": 0,
         "static": false,
         "modifier": 2,
-        "hp": 60,
-        "currentMaxHP": 60,
-        "ac": 66,
-        "currentAC": 66,
-        "note": "Test",
-        "path": "1-Party/Test.md",
-        "id": "ID_1a79d9198918",
-        "currentHP": 50,
+        "hp": 21,
+        "currentMaxHP": 21,
+        "ac": 15,
+        "currentAC": 15,
+        "note": "Grimmel",
+        "path": "1-Party/Mysteries of the Deep/Grimmel.md",
+        "id": "ID_0b88aa18c88b",
+        "currentHP": 21,
         "tempHP": 0,
         "status": [],
         "enabled": true,
-        "level": 11,
+        "level": 3,
         "player": true,
+        "active": false,
+        "hidden": false,
+        "friendly": false
+      },
+      {
+        "name": "Pentasa",
+        "initiative": 0,
+        "static": false,
+        "modifier": 2,
+        "hp": 32,
+        "currentMaxHP": 32,
+        "ac": 14,
+        "currentAC": 14,
+        "note": "Pentasa",
+        "path": "1-Party/Mysteries of the Deep/Pentasa.md",
+        "id": "ID_99ca3b2bdab9",
+        "currentHP": 32,
+        "tempHP": 0,
+        "status": [],
+        "enabled": true,
+        "level": 3,
+        "player": true,
+        "active": false,
         "hidden": false,
         "friendly": false
       }
     ],
     "state": false,
-    "name": "Example",
+    "name": null,
     "round": 1,
     "logFile": "",
     "rollHP": false
   },
-  "condense": false,
+  "condense": true,
   "clamp": true,
   "autoStatus": true,
   "beginnerTips": true,
@@ -236,8 +204,8 @@
   "rollHP": false,
   "descending": true,
   "builder": {
-    "showParty": true,
-    "showXP": true,
+    "showParty": false,
+    "showXP": false,
     "sidebarIcon": true,
     "headers": [
       {
@@ -260,9 +228,126 @@
         "field": "alignment",
         "type": 0
       }
-    ]
+    ],
+    "filters": {
+      "filters": [
+        {
+          "type": 0,
+          "text": "CR",
+          "fields": [
+            "cr"
+          ],
+          "options": [
+            0,
+            30
+          ],
+          "id": "ID_DEFAULT_CR_FILTER",
+          "derive": true
+        },
+        {
+          "type": 2,
+          "text": "Size",
+          "fields": [
+            "size"
+          ],
+          "options": [
+            "large",
+            "medium",
+            "huge",
+            "gargantuan",
+            "small",
+            "tiny"
+          ],
+          "id": "ID_DEFAULT_SIZE_FILTER",
+          "derive": true
+        },
+        {
+          "type": 2,
+          "text": "Type",
+          "fields": [
+            "type"
+          ],
+          "options": [
+            "aberration",
+            "humanoid",
+            "dragon",
+            "undead",
+            "elemental",
+            "monstrosity",
+            "construct",
+            "beast",
+            "plant",
+            "fiend",
+            "ooze",
+            "fey",
+            "giant",
+            "celestial",
+            "swarm of tiny beasts"
+          ],
+          "id": "ID_DEFAULT_TYPE_FILTER",
+          "derive": true
+        },
+        {
+          "type": 2,
+          "text": "Alignment",
+          "fields": [
+            "alignment"
+          ],
+          "options": [
+            "lawful evil",
+            "any alignment",
+            "chaotic evil",
+            "chaotic good",
+            "lawful good",
+            "neutral",
+            "lawful neutral",
+            "unaligned",
+            "any non-good alignment",
+            "any non-lawful alignment",
+            "neutral evil",
+            "any chaotic alignment",
+            "neutral good",
+            "chaotic neutral",
+            "neutral good (50%) or neutral evil (50%)",
+            "any evil alignment"
+          ],
+          "id": "ID_DEFAULT_ALIGNMENT_FILTER",
+          "derive": true
+        }
+      ],
+      "layout": [
+        {
+          "nested": [
+            {
+              "id": "ID_DEFAULT_CR_FILTER",
+              "type": "filter"
+            }
+          ],
+          "id": "ID_DEFAULT_NESTED_CR",
+          "type": "nested"
+        },
+        {
+          "id": "ID_DEFAULT_NESTED_LAYOUT",
+          "type": "nested",
+          "nested": [
+            {
+              "id": "ID_DEFAULT_SIZE_FILTER",
+              "type": "filter"
+            },
+            {
+              "id": "ID_DEFAULT_TYPE_FILTER",
+              "type": "filter"
+            },
+            {
+              "id": "ID_DEFAULT_ALIGNMENT_FILTER",
+              "type": "filter"
+            }
+          ]
+        }
+      ]
+    }
   },
-  "rollPlayerInitiatives": 0,
+  "rollPlayerInitiatives": 1,
   "leafletIntegration": false,
   "homebrew": [],
   "integrateSRD": true

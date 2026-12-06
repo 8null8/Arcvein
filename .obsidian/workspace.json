@@ -8,17 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "e0295b88d3a0eb39",
+            "id": "7f5c155d04d38141",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-Party/Mysteries of the Deep/Pentasa.md",
+                "file": "README.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Pentasa"
+              "title": "README"
             }
           }
         ]
@@ -123,105 +123,18 @@
         "type": "tabs",
         "children": [
           {
-            "id": "01866bcbc2fd8a19",
-            "type": "leaf",
-            "state": {
-              "type": "backlink",
-              "state": {
-                "collapseAll": false,
-                "extraContext": false,
-                "sortOrder": "alphabetical",
-                "showSearch": false,
-                "searchQuery": "",
-                "backlinkCollapsed": false,
-                "unlinkedCollapsed": false
-              },
-              "icon": "links-coming-in",
-              "title": "Backlinks"
-            }
-          },
-          {
-            "id": "505cdf32bf6b016b",
-            "type": "leaf",
-            "state": {
-              "type": "outgoing-link",
-              "state": {
-                "file": "0-Scratch Notes/Untitled 1.md",
-                "linksCollapsed": false,
-                "unlinkedCollapsed": false
-              },
-              "icon": "links-going-out",
-              "title": "Outgoing links from Untitled 1"
-            }
-          },
-          {
-            "id": "e0476cfc571d360e",
-            "type": "leaf",
-            "state": {
-              "type": "tag",
-              "state": {
-                "sortOrder": "frequency",
-                "useHierarchy": true,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-tags",
-              "title": "Tags"
-            }
-          },
-          {
             "id": "734965fc2bb6a962",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "2-World/Places/Shop of Stuff.md",
+                "file": "README.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Shop of Stuff"
-            }
-          },
-          {
-            "id": "bb21e6fb9beae31a",
-            "type": "leaf",
-            "state": {
-              "type": "initiative-tracker-view",
-              "state": {},
-              "icon": "lucide-ghost",
-              "title": "initiative-tracker-view"
-            }
-          },
-          {
-            "id": "c8c0bd3a84d4d5f1",
-            "type": "leaf",
-            "state": {
-              "type": "MAIN_VIEW",
-              "state": {},
-              "icon": "lucide-ghost",
-              "title": "MAIN_VIEW"
-            }
-          },
-          {
-            "id": "9f06b744419e5dab",
-            "type": "leaf",
-            "state": {
-              "type": "initiative-tracker-view",
-              "state": {},
-              "icon": "lucide-ghost",
-              "title": "initiative-tracker-view"
-            }
-          },
-          {
-            "id": "78f62065b0218d76",
-            "type": "leaf",
-            "state": {
-              "type": "DICE_ROLLER_VIEW",
-              "state": {},
-              "icon": "lucide-ghost",
-              "title": "DICE_ROLLER_VIEW"
+              "title": "Outline"
             }
           },
           {
@@ -239,26 +152,6 @@
             }
           },
           {
-            "id": "40a04a2cb55e71a4",
-            "type": "leaf",
-            "state": {
-              "type": "initiative-tracker-view",
-              "state": {},
-              "icon": "initiative-tracker",
-              "title": "Initiative Tracker"
-            }
-          },
-          {
-            "id": "e2bf4a1ee251e07f",
-            "type": "leaf",
-            "state": {
-              "type": "DICE_ROLLER_VIEW",
-              "state": {},
-              "icon": "dices",
-              "title": "Dice Tray"
-            }
-          },
-          {
             "id": "ee27dc731d491659",
             "type": "leaf",
             "state": {
@@ -266,74 +159,6 @@
               "state": {},
               "icon": "documents",
               "title": "Manage forms"
-            }
-          },
-          {
-            "id": "e9e37112bddb62b2",
-            "type": "leaf",
-            "state": {
-              "type": "modal-form-edit-form-view",
-              "state": {
-                "title": "New Person",
-                "name": "New-Person",
-                "customClassname": "ModalForm_TTRPG_Tuts_CSS",
-                "fields": [
-                  {
-                    "name": "SelectPersonName",
-                    "label": "Persons Name",
-                    "description": "Enter the name of the person.",
-                    "isRequired": true,
-                    "input": {
-                      "type": "text",
-                      "hidden": false
-                    }
-                  },
-                  {
-                    "name": "SelectParent",
-                    "label": "Select Person's Parent Location ",
-                    "description": "Select the area or place that this person s most commonly found in. ",
-                    "isRequired": true,
-                    "input": {
-                      "type": "multiselect",
-                      "source": "notes",
-                      "folder": "2-World/Regions",
-                      "folders": [
-                        "2-World/Hubs",
-                        "2-World/Points of Interest",
-                        "2-World/Places",
-                        "2-World/Districts",
-                        "2-World/Quests"
-                      ],
-                      "allowUnknownValues": false,
-                      "query": "",
-                      "multi_select_options": []
-                    }
-                  }
-                ],
-                "version": "1"
-              },
-              "icon": "note-glyph",
-              "title": "Edit form"
-            }
-          },
-          {
-            "id": "cf281ae911519cd3",
-            "type": "leaf",
-            "state": {
-              "type": "initiative-tracker-view",
-              "state": {},
-              "icon": "initiative-tracker",
-              "title": "Initiative Tracker"
-            }
-          },
-          {
-            "id": "563562325916b09e",
-            "type": "leaf",
-            "state": {
-              "type": "DICE_ROLLER_VIEW",
-              "state": {},
-              "icon": "dices",
-              "title": "Dice Tray"
             }
           },
           {
@@ -355,13 +180,24 @@
               "icon": "dices",
               "title": "Dice Tray"
             }
+          },
+          {
+            "id": "c8c0bd3a84d4d5f1",
+            "type": "leaf",
+            "state": {
+              "type": "MAIN_VIEW",
+              "state": {},
+              "icon": "srt-ribbon",
+              "title": "Solo RPG Toolkit"
+            }
           }
         ],
-        "currentTab": 9
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
-    "width": 457.5
+    "width": 479.4375,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -388,55 +224,55 @@
       "modalforms:Edit forms": false
     }
   },
-  "active": "e0295b88d3a0eb39",
+  "active": "7f5c155d04d38141",
   "lastOpenFiles": [
-    "1-DM Toolkit/Home.md",
-    "1-Party/Mysteries of the Deep/Pentasa.md",
-    "1-Party/Mysteries of the Deep/Iris.md",
-    "2-Campaign/Bailey Campain/Characters/Grimmel.md",
-    "2-Campaign/Bailey Campain/Curse-of-Strahd-Reloaded-main/Act I - Into the Mists/Arc B - Welcome to Barovia.md",
-    "2-Campaign/Bailey Campain/Curse-of-Strahd-Reloaded-main/Act I - Into the Mists/Arc A - Escape From Death House.md",
-    "2-Campaign/Bailey Campain/Curse-of-Strahd-Reloaded-main/Act I - Into the Mists/Act I Summary.md",
+    "3-Mechanics/CLI/vehicles/token/apparatus-of-kwalish-xdmg.webp",
+    "3-Mechanics/CLI/vehicles/img/apparatus-of-kwalish.webp",
+    "3-Mechanics/CLI/vehicles/vehicles.md",
+    "3-Mechanics/CLI/vehicles/apparatus-of-kwalish-xdmg.md",
+    "3-Mechanics/CLI/traps-hazards/img/poisoned-darts.webp",
+    "3-Mechanics/CLI/traps-hazards/img/green-slime.webp",
+    "3-Mechanics/CLI/traps-hazards/img/webs.webp",
+    "3-Mechanics/CLI/traps-hazards/traps-hazards.md",
+    "3-Mechanics/CLI/traps-hazards/slippery-ice-xdmg.md",
+    "3-Mechanics/CLI/traps-hazards/strong-wind-xdmg.md",
+    "3-Mechanics/CLI/traps-hazards/deep-water-xdmg.md",
+    "3-Mechanics/CLI/traps-hazards/river-styx-xdmg.md",
+    "3-Mechanics/CLI/traps-hazards/hidden-pit-xdmg.md",
+    "3-Mechanics/CLI/traps-hazards/heavy-precipitation-xdmg.md",
+    "3-Mechanics/CLI/traps-hazards/webs-xdmg.md",
+    "3-Mechanics/CLI/traps-hazards/wild-magic-zone-xdmg.md",
+    "3-Mechanics/CLI/traps-hazards/rolling-stone-xdmg.md",
+    "3-Mechanics/CLI/traps-hazards/rockslide-xdmg.md",
+    "3-Mechanics/CLI/traps-hazards/dehydration-xphb.md",
+    "3-Mechanics/CLI/traps-hazards/yellow-mold-xdmg.md",
+    "3-Mechanics/CLI/traps-hazards/brown-mold-xdmg.md",
+    "3-Mechanics/CLI/traps-hazards/falling-xphb.md",
+    "3-Mechanics/CLI/traps-hazards/inferno-xdmg.md",
+    "3-Mechanics/CLI/traps-hazards/razorvine-xdmg.md",
+    "3-Mechanics/CLI/traps-hazards/poisonous-gas-xdmg.md",
+    "3-Mechanics/CLI/traps-hazards/poisoned-darts-xdmg.md",
+    "3-Mechanics/CLI/traps-hazards/spiked-pit-xdmg.md",
+    "3-Mechanics/CLI/traps-hazards/fire-casting-statue-xdmg.md",
+    "3-Mechanics/CLI/traps-hazards/fireball-fungus-xdmg.md",
+    "3-Mechanics/CLI/traps-hazards/vicious-vine-xdmg.md",
+    "3-Mechanics/CLI/spells/img/silent-image.webp",
+    "3-Mechanics/CLI/spells/img/chromatic-orb.webp",
+    "3-Mechanics/CLI/spells/img/hunger-of-hadar.webp",
+    "3-Mechanics/CLI/spells/img/phantom-steed.webp",
+    "3-Mechanics/CLI/spells/img/shapechange.webp",
+    "3-Mechanics/CLI/spells/img/mordenkainens-magnificent-mansion.webp",
+    "3-Mechanics/CLI/vehicles/token",
+    "3-Mechanics/CLI/vehicles/img",
+    "3-Mechanics/CLI/vehicles",
+    "3-Mechanics/CLI/traps-hazards/img",
+    "3-Mechanics/CLI/traps-hazards",
+    "3-Mechanics/CLI/tables",
+    "3-Mechanics/CLI/spells/img",
+    "3-Mechanics/CLI/spells",
+    "3-Mechanics/CLI/rules/variant-rules",
+    "3-Mechanics/CLI/rules",
     "2-Campaign/Bailey Campain/Curse-of-Strahd-Reloaded-main/Act I - Into the Mists/Act I Plot Map.canvas",
-    "2-Campaign/Bailey Campain/Curse-of-Strahd-Reloaded-main/_other/templates/combat.md",
-    "2-Campaign/Bailey Campain/Curse-of-Strahd-Reloaded-main/Act II - The Shadowed Town/Act II Summary.md",
-    "2-Campaign/Bailey Campain/Curse-of-Strahd-Reloaded-main/images/Abbot_copy.png",
-    "2-Campaign/Bailey Campain/Curse-of-Strahd-Reloaded-main/images/Amber Shard.png",
-    "2-Campaign/Bailey Campain/Curse-of-Strahd-Reloaded-main/images/Amber_Constructs__Sarcophagi.png",
-    "2-Campaign/Bailey Campain/Curse-of-Strahd-Reloaded-main/images/Ana_Phase_2.png",
-    "2-Campaign/Bailey Campain/Curse-of-Strahd-Reloaded-main/Act I - Into the Mists/Arc C - Into the Valley.md",
-    "2-Campaign/The Corrupted Ones/The Corrupted Ones.md",
-    "1-Party/Mysteries of the Deep/Grimmel.md",
-    "1-Session Journals/10-24-26 Mysteries of the Deep.md",
-    "1-Session Journals/10-03-26 Bailey Campaign.md",
-    "README.md",
-    "1-Party/Mysteries of the Deep/Samhein.md",
-    "1-Party/Mysteries of the Deep/Rune.md",
-    "1-Session Journals/09-12-26 Bailey Campaign.md",
-    "2-Campaign/Quests/Quests.md",
-    "0-Obsidian TTRPG Tutorial/0-Obsidian TTRPG Tutorial.md",
-    "z_Assets/Pasted image 20240630204049.png",
-    "z_Assets/Pasted image 20240630204305.png",
-    "z_Assets/Pasted Image 20240630211249_215.png",
-    "z_Assets/download.gif",
-    "z_Assets/A Cave.png",
-    "1-DM Toolkit/Test City.md",
-    "1-DM Toolkit/Home Embeds.md",
-    "1-DM Toolkit/Travel Calculator.md",
-    "1-DM Toolkit/Map Calculator.md",
-    "1-DM Toolkit/Vault Report.md",
-    "0-Scratch Notes/Random Dungeon.md",
-    "1-Party/Mysteries of the Deep",
-    "z_Assets/Fighter Gemmy.png",
-    "ZoomMap/SVGs/rpg-awesome/rpg-awesome-raw-master/LICENSE",
-    "ZoomMap/SVGs/rpg-awesome/rpg-awesome-raw-master/Font",
-    "ZoomMap/SVGs/rpg-awesome/rpg-awesome-raw-master",
-    "ZoomMap/SVGs/rpg-awesome",
-    "ZoomMap/SVGs/rpg-awesome.zip",
-    "ZoomMap/SVGs",
-    "ZoomMap/travel-pack-trp-2hac0w.json",
-    "z_Assets/travel-pack-DnD5e.json",
-    "z_Assets/travel-pack-PPF2e.json",
     "0-Scratch Notes/Untitled.canvas",
     "0-Scratch Notes/MoC - Canvas Home Page.canvas",
     "Untitled.canvas"

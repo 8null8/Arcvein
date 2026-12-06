@@ -1,6 +1,1685 @@
 {
-  "monsters": [],
-  "defaultLayouts": {},
+  "monsters": [
+    [
+      "Random Encounters",
+      {
+        "image": null,
+        "bestiary": true,
+        "name": "Random Encounters",
+        "source": [],
+        "alignment": null,
+        "hp": null,
+        "hit_dice": "",
+        "speed": "—",
+        "stats": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "damage_immunities": "",
+        "damage_resistances": "",
+        "damage_vulnerabilities": "",
+        "condition_immunities": "",
+        "saves": [],
+        "skillsaves": [],
+        "senses": "",
+        "languages": "",
+        "traits": [],
+        "actions": [],
+        "bonus_actions": [],
+        "reactions": [],
+        "legendary_actions": [],
+        "mythic_actions": [],
+        "spells": [],
+        "spellsNotes": ""
+      }
+    ],
+    [
+      "Barovian Commoner",
+      {
+        "image": null,
+        "bestiary": true,
+        "name": "Barovian Commoner",
+        "source": [
+          "Curse of Strahd"
+        ],
+        "type": "humanoid",
+        "subtype": "any race",
+        "size": "Medium",
+        "alignment": "any alignment",
+        "hp": 4,
+        "hit_dice": "1d8",
+        "ac": 10,
+        "speed": "30 ft.",
+        "stats": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "damage_immunities": "",
+        "damage_resistances": "",
+        "damage_vulnerabilities": "",
+        "condition_immunities": "",
+        "saves": [],
+        "skillsaves": [],
+        "senses": "passive Perception 10",
+        "languages": "any one language (usually Common)",
+        "cr": "0",
+        "traits": [],
+        "actions": [
+          {
+            "name": "Pitchfork",
+            "desc": "Melee Weapon Attack +2 to hit, reach 5 ft., one target. 3 (1d6) piercing damage."
+          }
+        ],
+        "bonus_actions": [],
+        "reactions": [],
+        "legendary_actions": [],
+        "mythic_actions": [],
+        "spells": [],
+        "spellsNotes": ""
+      }
+    ],
+    [
+      "Barovian Scout",
+      {
+        "image": null,
+        "bestiary": true,
+        "name": "Barovian Scout",
+        "source": [
+          "Curse of Strahd"
+        ],
+        "type": "humanoid",
+        "subtype": "any race",
+        "size": "Medium",
+        "alignment": "any alignment",
+        "hp": 16,
+        "hit_dice": "3d8 + 3",
+        "ac": "13 (leather armor)",
+        "speed": "30 ft.",
+        "stats": [
+          11,
+          14,
+          12,
+          11,
+          13,
+          11
+        ],
+        "damage_immunities": "",
+        "damage_resistances": "",
+        "damage_vulnerabilities": "",
+        "condition_immunities": "",
+        "saves": [],
+        "skillsaves": [
+          {
+            "nature": "4"
+          },
+          {
+            "perception": "5"
+          },
+          {
+            "stealth": "6"
+          },
+          {
+            "survival": "5"
+          }
+        ],
+        "senses": "passive Perception 15",
+        "languages": "any one language (usually Common)",
+        "cr": "1/2",
+        "traits": [
+          {
+            "name": "Keen Hearing and Sight",
+            "desc": "The scout has advantage on Wisdom (Perception) checks that rely on hearing or sight."
+          }
+        ],
+        "actions": [
+          {
+            "name": "Multiattack",
+            "desc": "The scout makes two melee attacks or two ranged attacks."
+          },
+          {
+            "name": "Shortsword",
+            "desc": "Melee Weapon Attack +4 to hit, reach 5 ft., one target. 5 (1d6 + 2) piercing damage."
+          },
+          {
+            "name": "Light Crossbows",
+            "desc": "Ranged Weapon Attack +4 to hit, ranged 80/320 ft., one target. 6 (1d8 + 2) piercing damage."
+          }
+        ],
+        "bonus_actions": [],
+        "reactions": [],
+        "legendary_actions": [],
+        "mythic_actions": [],
+        "spells": [],
+        "spellsNotes": ""
+      }
+    ],
+    [
+      "Berserker",
+      {
+        "image": null,
+        "bestiary": true,
+        "name": "Berserker",
+        "source": [
+          "Monster Manual"
+        ],
+        "type": "humanoid",
+        "subtype": "any race",
+        "size": "Medium",
+        "alignment": "chaotic good neutral (good/evil axis) evil",
+        "hp": 67,
+        "hit_dice": "9d8 + 27",
+        "ac": "13 (hide armor)",
+        "speed": "30 ft.",
+        "stats": [
+          16,
+          12,
+          17,
+          9,
+          11,
+          9
+        ],
+        "damage_immunities": "",
+        "damage_resistances": "",
+        "damage_vulnerabilities": "",
+        "condition_immunities": "",
+        "saves": [],
+        "skillsaves": [],
+        "senses": "passive Perception 10",
+        "languages": "any one language (usually Common)",
+        "cr": "2",
+        "traits": [
+          {
+            "name": "Reckless",
+            "desc": "At the start of its turn, the berserker can gain advantage on all melee weapon attack rolls during that turn, but attack rolls against it have advantage until the start of its next turn."
+          }
+        ],
+        "actions": [
+          {
+            "name": "Greataxe",
+            "desc": "Melee Weapon Attack +5 to hit, reach 5 ft., one target. 9 (1d12 + 3) slashing damage."
+          }
+        ],
+        "bonus_actions": [],
+        "reactions": [],
+        "legendary_actions": [],
+        "mythic_actions": [],
+        "spells": [],
+        "spellsNotes": ""
+      }
+    ],
+    [
+      "Dire Wolf",
+      {
+        "image": null,
+        "bestiary": true,
+        "name": "Dire Wolf",
+        "source": [
+          "Monster Manual"
+        ],
+        "type": "beast",
+        "size": "Large",
+        "alignment": "unaligned",
+        "hp": 37,
+        "hit_dice": "5d10 + 10",
+        "ac": "14 (natural armor)",
+        "speed": "50 ft.",
+        "stats": [
+          17,
+          15,
+          15,
+          3,
+          12,
+          7
+        ],
+        "damage_immunities": "",
+        "damage_resistances": "",
+        "damage_vulnerabilities": "",
+        "condition_immunities": "",
+        "saves": [],
+        "skillsaves": [
+          {
+            "perception": "3"
+          },
+          {
+            "stealth": "4"
+          }
+        ],
+        "senses": "passive Perception 13",
+        "languages": "",
+        "cr": "1",
+        "traits": [
+          {
+            "name": "Keen Hearing and Smell",
+            "desc": "The wolf has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+          },
+          {
+            "name": "Pack Tactics",
+            "desc": "The wolf has advantage on an attack roll against a creature if at least one of the wolf's allies is within 5 feet of the creature and the ally isn't incapacitated."
+          }
+        ],
+        "actions": [
+          {
+            "name": "Bite",
+            "desc": "Melee Weapon Attack +5 to hit, reach 5 ft., one target. 10 (2d6 + 3) piercing damage. If the target is a creature, it must succeed on a 13 Strength saving throw or be knocked prone."
+          }
+        ],
+        "bonus_actions": [],
+        "reactions": [],
+        "legendary_actions": [],
+        "mythic_actions": [],
+        "spells": [],
+        "spellsNotes": ""
+      }
+    ],
+    [
+      "Druid",
+      {
+        "image": null,
+        "bestiary": true,
+        "name": "Druid",
+        "source": [
+          "Monster Manual"
+        ],
+        "type": "humanoid",
+        "subtype": "any race",
+        "size": "Medium",
+        "alignment": "any alignment",
+        "hp": 27,
+        "hit_dice": "5d8 + 5",
+        "ac": 11,
+        "speed": "30 ft.",
+        "stats": [
+          10,
+          12,
+          13,
+          12,
+          15,
+          11
+        ],
+        "damage_immunities": "",
+        "damage_resistances": "",
+        "damage_vulnerabilities": "",
+        "condition_immunities": "",
+        "saves": [],
+        "skillsaves": [
+          {
+            "medicine": "4"
+          },
+          {
+            "nature": "3"
+          },
+          {
+            "perception": "4"
+          }
+        ],
+        "senses": "passive Perception 14",
+        "languages": "Druidic plus any two languages",
+        "cr": "2",
+        "traits": [],
+        "actions": [
+          {
+            "name": "Quarterstaff",
+            "desc": "Melee Weapon Attack +2 to hit (+4 to hit with shillelagh), reach 5 ft., one target. 3 (1d6) bludgeoning damage, 4 (1d8) bludgeoning damage if wielded with two hands, or 6 (1d8 + 2) bludgeoning damage with shillelagh."
+          }
+        ],
+        "bonus_actions": [],
+        "reactions": [],
+        "legendary_actions": [],
+        "mythic_actions": [],
+        "spells": [
+          "The druid is a 4th-level spellcaster. Its spellcasting ability is Wisdom (spell save 12, +4 to hit with spell attacks). It has the following druid spells prepared:",
+          {
+            "Cantrips (at will)": "druidcraft, produce flame, shillelagh"
+          },
+          {
+            "1st level (4 slots)": "entangle, longstrider, speak with animals, thunderwave"
+          },
+          {
+            "2nd level (3 slots)": "animal messenger, barkskin"
+          }
+        ],
+        "spellsNotes": ""
+      }
+    ],
+    [
+      "Ghost",
+      {
+        "image": null,
+        "bestiary": true,
+        "name": "Ghost",
+        "source": [
+          "Monster Manual"
+        ],
+        "type": "undead",
+        "size": "Medium",
+        "alignment": "any alignment",
+        "hp": 45,
+        "hit_dice": "10d8",
+        "ac": 11,
+        "speed": "0 ft., fly 40 ft. (hover)",
+        "stats": [
+          7,
+          13,
+          10,
+          10,
+          12,
+          17
+        ],
+        "damage_immunities": "cold, necrotic, poison",
+        "damage_resistances": "acid, fire, lightning, thunder, bludgeoning, piercing, slashing from nonmagical attacks",
+        "damage_vulnerabilities": "",
+        "condition_immunities": "charmed, exhaustion, frightened, grappled, paralyzed, petrified, poisoned, prone, restrained",
+        "saves": [],
+        "skillsaves": [],
+        "senses": "darkvision 60 ft., passive Perception 11",
+        "languages": "any languages it knew in life",
+        "cr": "4",
+        "traits": [
+          {
+            "name": "Ethereal Sight",
+            "desc": "The ghost can see 60 feet into the Ethereal Plane when it is on the Material Plane, and vice versa."
+          },
+          {
+            "name": "Incorporeal Movement",
+            "desc": "The ghost can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
+          }
+        ],
+        "actions": [
+          {
+            "name": "Withering Touch",
+            "desc": "Melee Weapon Attack +5 to hit, reach 5 ft., one target. 17 (4d6 + 3) necrotic damage."
+          },
+          {
+            "name": "Etherealness",
+            "desc": "The ghost enters the Ethereal Plane from the Material Plane, or vice versa. It is visible on the Material Plane while it is in the Border Ethereal, and vice versa, yet it can't affect or be affected by anything on the other plane."
+          },
+          {
+            "name": "Horrifying Visage",
+            "desc": "Each non-undead creature within 60 feet of the ghost that can see it must succeed on a 13 Wisdom saving throw or be frightened for 1 minute. If the save fails by 5 or more, the target also ages 1d4 × 10 years. A frightened target can repeat the saving throw at the end of each of its turns, ending the frightened condition on itself on a success. If a target's saving throw is successful or the effect ends for it, the target is immune to this ghost's Horrifying Visage for the next 24 hours. The aging effect can be reversed with a greater restoration spell, but only within 24 hours of it occurring."
+          },
+          {
+            "name": "Possession (Recharge 6)",
+            "desc": "One humanoid that the ghost can see within 5 feet of it must succeed on a 13 Charisma saving throw or be possessed by the ghost; the ghost then disappears, and the target is incapacitated and loses control of its body. The ghost now controls the body but doesn't deprive the target of awareness. The ghost can't be targeted by any attack, spell, or other effect, except ones that turn undead, and it retains its alignment, Intelligence, Wisdom, Charisma, and immunity to being charmed and frightened. It otherwise uses the possessed target's statistics, but doesn't gain access to the target's knowledge, class features, or proficiencies.\nThe possession lasts until the body drops to 0 hit points, the ghost ends it as a bonus action, or the ghost is turned or forced out by an effect like the dispel evil and good spell. When the possession ends, the ghost reappears in an unoccupied space within 5 feet of the body. The target is immune to this ghost's Possession for 24 hours after succeeding on the saving throw or after the possession ends."
+          }
+        ],
+        "bonus_actions": [],
+        "reactions": [],
+        "legendary_actions": [],
+        "mythic_actions": [],
+        "spells": [],
+        "spellsNotes": ""
+      }
+    ],
+    [
+      "Needle Blight",
+      {
+        "image": null,
+        "bestiary": true,
+        "name": "Needle Blight",
+        "source": [
+          "Monster Manual"
+        ],
+        "type": "plant",
+        "size": "Medium",
+        "alignment": "neutral evil",
+        "hp": 11,
+        "hit_dice": "2d8 + 2",
+        "ac": "12 (natural armor)",
+        "speed": "30 ft.",
+        "stats": [
+          12,
+          12,
+          13,
+          4,
+          8,
+          3
+        ],
+        "damage_immunities": "",
+        "damage_resistances": "",
+        "damage_vulnerabilities": "",
+        "condition_immunities": "blinded, deafened",
+        "saves": [],
+        "skillsaves": [],
+        "senses": "blindsight 60 ft. (blind beyond this radius), passive Perception 9",
+        "languages": "understands Common but can't speak",
+        "cr": "1/4",
+        "traits": [],
+        "actions": [
+          {
+            "name": "Claws",
+            "desc": "Melee Weapon Attack +3 to hit, reach 5 ft., one target. 6 (2d4 + 1) piercing damage."
+          },
+          {
+            "name": "Needles",
+            "desc": "Ranged Weapon Attack +3 to hit, range 30/60 ft., one target. 8 (2d6 + 1) piercing damage."
+          }
+        ],
+        "bonus_actions": [],
+        "reactions": [],
+        "legendary_actions": [],
+        "mythic_actions": [],
+        "spells": [],
+        "spellsNotes": ""
+      }
+    ],
+    [
+      "Revenant",
+      {
+        "image": null,
+        "bestiary": true,
+        "name": "Revenant",
+        "source": [
+          "Monster Manual"
+        ],
+        "type": "undead",
+        "size": "Medium",
+        "alignment": "neutral",
+        "hp": 136,
+        "hit_dice": "16d8 + 64",
+        "ac": "13 (leather armor)",
+        "speed": "30 ft.",
+        "stats": [
+          18,
+          14,
+          18,
+          13,
+          16,
+          18
+        ],
+        "damage_immunities": "poison",
+        "damage_resistances": "necrotic, psychic",
+        "damage_vulnerabilities": "",
+        "condition_immunities": "charmed, exhaustion, frightened, paralyzed, poisoned, stunned",
+        "saves": [
+          {
+            "strength": "7"
+          },
+          {
+            "constitution": "7"
+          },
+          {
+            "wisdom": "6"
+          },
+          {
+            "charisma": "7"
+          }
+        ],
+        "skillsaves": [],
+        "senses": "darkvision 60 ft., passive Perception 13",
+        "languages": "the languages it knew in life",
+        "cr": "5",
+        "traits": [
+          {
+            "name": "Regeneration",
+            "desc": "The revenant regains 10 hit points at the start of its turn. If the revenant takes fire or radiant damage, this trait doesn't function at the start of the revenant's next turn. The revenant's body is destroyed only if it starts its turn with 0 hit points and doesn't regenerate."
+          },
+          {
+            "name": "Rejuvenation",
+            "desc": "When the revenant's body is destroyed, its soul lingers. After 24 hours, the soul inhabits and animates another humanoid corpse on the same plane of existence and regains all its hit points. While the soul is bodiless, a wish spell can be used to force the soul to go to the afterlife and not return."
+          },
+          {
+            "name": "Turn Immunity",
+            "desc": "The revenant is immune to effects that turn undead."
+          },
+          {
+            "name": "Vengeful Tracker",
+            "desc": "The revenant knows the distance to and direction of any creature against which it seeks revenge, even if the creature and the revenant are on different planes of existence. If the creature being tracked by the revenant dies, the revenant knows."
+          }
+        ],
+        "actions": [
+          {
+            "name": "Multiattack",
+            "desc": "The revenant makes two fist attacks."
+          },
+          {
+            "name": "Fist",
+            "desc": "Melee Weapon Attack +7 to hit, reach 5 ft., one target. 11 (2d6 + 4) bludgeoning damage. If the target is a creature against which the revenant has sworn vengeance, the target takes an extra 14 (4d6) bludgeoning damage. Instead of dealing damage, the revenant can grapple the target (escape 14) provided the target is Large or smaller."
+          },
+          {
+            "name": "Vengeful Glare",
+            "desc": "The revenant targets one creature it can see within 30 feet of it and against which it has sworn vengeance. The target must make a 15 Wisdom saving throw. On a failure, the target is paralyzed until the revenant deals damage to it, or until the end of the revenant's next turn. When the paralysis ends, the target is frightened of the revenant for 1 minute. The frightened target can repeat the saving throw at the end of each of its turns, with disadvantage if it can see the revenant, ending the frightened condition on itself on a success."
+          }
+        ],
+        "bonus_actions": [],
+        "reactions": [],
+        "legendary_actions": [],
+        "mythic_actions": [],
+        "spells": [],
+        "spellsNotes": ""
+      }
+    ],
+    [
+      "Scarecrow",
+      {
+        "image": null,
+        "bestiary": true,
+        "name": "Scarecrow",
+        "source": [
+          "Monster Manual"
+        ],
+        "type": "construct",
+        "size": "Medium",
+        "alignment": "chaotic evil",
+        "hp": 36,
+        "hit_dice": "8d8",
+        "ac": 11,
+        "speed": "30 ft.",
+        "stats": [
+          11,
+          13,
+          11,
+          10,
+          10,
+          13
+        ],
+        "damage_immunities": "poison",
+        "damage_resistances": "bludgeoning, piercing, slashing from nonmagical attacks",
+        "damage_vulnerabilities": "fire",
+        "condition_immunities": "charmed, exhaustion, frightened, paralyzed, poisoned, unconscious",
+        "saves": [],
+        "skillsaves": [],
+        "senses": "darkvision 60 ft., passive Perception 10",
+        "languages": "understands the languages of its creator but can't speak",
+        "cr": "1",
+        "traits": [
+          {
+            "name": "False Appearance",
+            "desc": "While the scarecrow remains motionless, it is indistinguishable from an ordinary, inanimate scarecrow."
+          }
+        ],
+        "actions": [
+          {
+            "name": "Multiattack",
+            "desc": "The scarecrow makes two claw attacks."
+          },
+          {
+            "name": "Claw",
+            "desc": "Melee Weapon Attack +3 to hit, reach 5 ft., one target. 6 (2d4 + 1) slashing damage. If the target is a creature, it must succeed on a 11 Wisdom saving throw or be frightened until the end of the scarecrow's next turn."
+          },
+          {
+            "name": "Terrifying Glare",
+            "desc": "The scarecrow targets one creature it can see within 30 feet of it. If the target can see the scarecrow, the target must succeed on a 11 Wisdom saving throw or be magically frightened until the end of the scarecrow's next turn. The frightened target is paralyzed."
+          }
+        ],
+        "bonus_actions": [],
+        "reactions": [],
+        "legendary_actions": [],
+        "mythic_actions": [],
+        "spells": [],
+        "spellsNotes": ""
+      }
+    ],
+    [
+      "Strahd Zombie",
+      {
+        "image": null,
+        "bestiary": true,
+        "name": "Strahd Zombie",
+        "source": [
+          "Curse of Strahd"
+        ],
+        "type": "undead",
+        "size": "Medium",
+        "alignment": "unaligned",
+        "hp": 30,
+        "hit_dice": "4d8 + 12",
+        "ac": 8,
+        "speed": "20 ft.",
+        "stats": [
+          13,
+          6,
+          16,
+          3,
+          6,
+          5
+        ],
+        "damage_immunities": "poison",
+        "damage_resistances": "",
+        "damage_vulnerabilities": "",
+        "condition_immunities": "poisoned",
+        "saves": [
+          {
+            "wisdom": "0"
+          }
+        ],
+        "skillsaves": [],
+        "senses": "darkvision 60 ft., passive Perception 8",
+        "languages": "understands the languages it knew in life but can't speak",
+        "cr": "1",
+        "traits": [
+          {
+            "name": "Loathsome Limbs",
+            "desc": "Whenever the zombie takes at least 5 bludgeoning or slashing damage at one time, roll a d20 to determine what else happens to it:\n1–8: One leg is severed from the zombie if it has any legs left.\n9–16: One arm is severed from the zombie if it has any arms left.\n17–20: The zombie is decapitated.\nIf the zombie is reduced to 0 hit points, all parts of it die. Until then, a severed part acts on the zombie's initiative and has its own action and movement. A severed part has AC 8. Any damage it takes is subtracted from the zombie's hit points.\nA severed leg is unable to attack and has a speed of 5 feet.\nA severed arm has a speed of 5 feet and can make one claw attack on its turn, with disadvantage on the attack roll. Each time the zombie loses an arm, it loses a claw attack.\nIf its head is severed, the zombie loses its bite attack and its body is blinded unless the head can see it. The severed head has a speed of 0 feet. It can make a bite attack, but only against a target in its space.\nThe zombie's speed is halved if it's missing a leg. If it loses both legs, it falls prone. If it has both arms, it can crawl. With only one arm, it can still crawl, but its speed is halved. With no arms or legs, its speed is 0 feet, and it can't benefit from bonuses to speed."
+          }
+        ],
+        "actions": [
+          {
+            "name": "Multiattack",
+            "desc": "The zombie makes three attacks: one with its bite and two with its claws."
+          },
+          {
+            "name": "Bite",
+            "desc": "Melee Weapon Attack +3 to hit, reach 5 ft., one target. 3 (1d4 + 1) piercing damage."
+          },
+          {
+            "name": "Claw",
+            "desc": "Melee Weapon Attack +3 to hit, reach 5 ft., one target. 4 (1d6 + 1) slashing damage."
+          }
+        ],
+        "bonus_actions": [],
+        "reactions": [],
+        "legendary_actions": [],
+        "mythic_actions": [],
+        "spells": [],
+        "spellsNotes": ""
+      }
+    ],
+    [
+      "Swarm of Ravens",
+      {
+        "image": null,
+        "bestiary": true,
+        "name": "Swarm of Ravens",
+        "source": [
+          "Monster Manual"
+        ],
+        "type": "beast",
+        "size": "Medium",
+        "alignment": "unaligned",
+        "hp": 24,
+        "hit_dice": "7d8 - 7",
+        "ac": 12,
+        "speed": "10 ft., fly 50 ft.",
+        "stats": [
+          6,
+          14,
+          8,
+          3,
+          12,
+          6
+        ],
+        "damage_immunities": "",
+        "damage_resistances": "bludgeoning, piercing, slashing",
+        "damage_vulnerabilities": "",
+        "condition_immunities": "charmed, frightened, grappled, paralyzed, petrified, prone, restrained, stunned",
+        "saves": [],
+        "skillsaves": [
+          {
+            "perception": "5"
+          }
+        ],
+        "senses": "passive Perception 15",
+        "languages": "",
+        "cr": "1/4",
+        "traits": [
+          {
+            "name": "Swarm",
+            "desc": "The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny raven. The swarm can't regain hit points or gain temporary hit points."
+          }
+        ],
+        "actions": [
+          {
+            "name": "Beaks",
+            "desc": "Melee Weapon Attack +4 to hit, reach 5 ft., one target in the swarm's space. 7 (2d6) piercing damage, or 3 (1d6) piercing damage if the swarm has half of its hit points or fewer."
+          }
+        ],
+        "bonus_actions": [],
+        "reactions": [],
+        "legendary_actions": [],
+        "mythic_actions": [],
+        "spells": [],
+        "spellsNotes": ""
+      }
+    ],
+    [
+      "Twig Blight",
+      {
+        "image": null,
+        "bestiary": true,
+        "name": "Twig Blight",
+        "source": [
+          "Monster Manual"
+        ],
+        "type": "plant",
+        "size": "Small",
+        "alignment": "neutral evil",
+        "hp": 4,
+        "hit_dice": "1d6 + 1",
+        "ac": "13 (natural armor)",
+        "speed": "20 ft.",
+        "stats": [
+          6,
+          13,
+          12,
+          4,
+          8,
+          3
+        ],
+        "damage_immunities": "",
+        "damage_resistances": "",
+        "damage_vulnerabilities": "fire",
+        "condition_immunities": "blinded, deafened",
+        "saves": [],
+        "skillsaves": [
+          {
+            "stealth": "3"
+          }
+        ],
+        "senses": "blindsight 60 ft. (blind beyond this radius), passive Perception 9",
+        "languages": "understands Common but can't speak",
+        "cr": "1/8",
+        "traits": [
+          {
+            "name": "False Appearance",
+            "desc": "While the blight remains motionless, it is indistinguishable from a dead shrub."
+          }
+        ],
+        "actions": [
+          {
+            "name": "Claws",
+            "desc": "Melee Weapon Attack +3 to hit, reach 5 ft., one target. 3 (1d4 + 1) piercing damage."
+          }
+        ],
+        "bonus_actions": [],
+        "reactions": [],
+        "legendary_actions": [],
+        "mythic_actions": [],
+        "spells": [],
+        "spellsNotes": ""
+      }
+    ],
+    [
+      "Vistana Bandit",
+      {
+        "image": null,
+        "bestiary": true,
+        "name": "Vistana Bandit",
+        "source": [
+          "Curse of Strahd"
+        ],
+        "type": "humanoid",
+        "subtype": "any race",
+        "size": "Medium",
+        "alignment": "neutral (law/chaos axis) chaotic good neutral (good/evil axis) evil",
+        "hp": 11,
+        "hit_dice": "2d8 + 2",
+        "ac": "12 (leather armor)",
+        "speed": "30 ft.",
+        "stats": [
+          11,
+          12,
+          12,
+          10,
+          10,
+          10
+        ],
+        "damage_immunities": "",
+        "damage_resistances": "",
+        "damage_vulnerabilities": "",
+        "condition_immunities": "",
+        "saves": [],
+        "skillsaves": [],
+        "senses": "passive Perception 10",
+        "languages": "any one language (usually Common)",
+        "cr": "1/8",
+        "traits": [],
+        "actions": [
+          {
+            "name": "Scimitar",
+            "desc": "Melee Weapon Attack +3 to hit, reach 5 ft., one target. 4 (1d6 + 1) slashing damage."
+          },
+          {
+            "name": "Light Crossbow",
+            "desc": "Ranged Weapon Attack +3 to hit, range 80/320 ft., one target. 5 (1d8 + 1) piercing damage."
+          },
+          {
+            "name": "Curse (Recharges After a Long Rest)",
+            "desc": "The Vistana targets one creature that it can see within 30 feet of it. The target must succeed on a 10 Wisdom saving throw or be cursed. The Vistana chooses the curse's effect from the options that follow; other Vistani curses are possible. All such effects deal psychic damage to the Vistani who uttered them when they end:"
+          },
+          {
+            "name": "The target is unable to perform a certain kind of act involving fine motor control, such as tying knots, writing, playing an instrument, sewing, or casting spells that have somatic components. When this curse ends, the Vistana takes 1d6 psychic damage.",
+            "desc": ""
+          },
+          {
+            "name": "The target's appearance changes in a sinister yet purely cosmetic way. For example, the curse can place a scar on the target's face, turn the target's teeth into yellow fangs, or give the target bad breath. When this curse ends, the Vistana takes 1d6 psychic damage.",
+            "desc": ""
+          },
+          {
+            "name": "A nonmagical item in the target's possession (chosen by the DM) disappears and can't be found until the curse ends. The lost item can weigh no more than 1 pound. When this curse ends, the Vistana takes 1d6 psychic damage.",
+            "desc": ""
+          },
+          {
+            "name": "The target gains vulnerability to a damage type of the Vistana's choice. When this curse ends, the Vistana takes 3d6 psychic damage.",
+            "desc": ""
+          },
+          {
+            "name": "The target has disadvantage on ability checks and saving throws tied to one ability score of the Vistana's choice. When this curse ends, the Vistana takes 3d6 psychic damage.",
+            "desc": ""
+          },
+          {
+            "name": "The target's attunement to one magic item (chosen by the DM) ends, and the target can't attune to the chosen item until the curse ends. When this curse ends, the Vistana takes 5d6 psychic damage.",
+            "desc": ""
+          },
+          {
+            "name": "The target is blinded, deafened, or both. When this curse ends, the Vistana takes 5d6 psychic damage.",
+            "desc": ""
+          },
+          {
+            "name": "Evil Eye (Recharges after a Short or Long Rest)",
+            "desc": "As an action, a Vistana can target a creature within 10 feet that the Vistana can see. This magical ability, which the Vistani call the Evil Eye, duplicates the duration and effect of the animal friendship, charm person, or hold person spell (Vistana's choice; spell 10), but requires neither somatic nor material components. If the target succeeds on the save, the Vistana is blinded until the end of the Vistana's next turn.\nA Vistana who uses Evil Eye can't use it again before finishing a short or long rest. Once a target succeeds on a saving throw against a Vistana's Evil Eye, it is immune to the Evil Eye of all Vistani for 24 hours."
+          }
+        ],
+        "bonus_actions": [],
+        "reactions": [],
+        "legendary_actions": [],
+        "mythic_actions": [],
+        "spells": [],
+        "spellsNotes": ""
+      }
+    ],
+    [
+      "Wereraven",
+      {
+        "image": null,
+        "bestiary": true,
+        "name": "Wereraven",
+        "source": [
+          "Van Richten's Guide to Ravenloft",
+          "Curse of Strahd"
+        ],
+        "type": "humanoid",
+        "subtype": "human, shapechanger",
+        "size": "Medium",
+        "alignment": null,
+        "hp": 31,
+        "hit_dice": "7d8",
+        "ac": 12,
+        "speed": "30 ft. (fly 50 ft. in raven and hybrid forms)",
+        "stats": [
+          10,
+          15,
+          11,
+          13,
+          15,
+          14
+        ],
+        "damage_immunities": "",
+        "damage_resistances": "",
+        "damage_vulnerabilities": "",
+        "condition_immunities": "",
+        "saves": [],
+        "skillsaves": [
+          {
+            "insight": "4"
+          },
+          {
+            "perception": "6"
+          }
+        ],
+        "senses": "passive Perception 16",
+        "languages": "Common (can't speak in raven form)",
+        "cr": "2",
+        "traits": [
+          {
+            "name": "Shapechanger",
+            "desc": "The wereraven can use its action to polymorph into a raven-humanoid hybrid or into a raven, or back into its human form. Its statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its human form if it dies."
+          },
+          {
+            "name": "Mimicry",
+            "desc": "The wereraven can mimic simple sounds it has heard, such as a person whispering, a baby crying, or an animal chittering. A creature that hears the sounds can tell they are imitations with a successful 10 Wisdom (Insight) check."
+          },
+          {
+            "name": "Regeneration",
+            "desc": "The wereraven regains 10 hit points at the start of its turn. If the wereraven takes damage from a silvered weapon or a spell, this trait doesn't function at the start of the wereraven's next turn. The wereraven dies only if it starts its turn with 0 hit points and doesn't regenerate."
+          }
+        ],
+        "actions": [
+          {
+            "name": "Multiattack (Human or Hybrid Form Only)",
+            "desc": "The wereraven makes two weapon attacks, one of which can be with its hand crossbow."
+          },
+          {
+            "name": "Beak (Raven or Hybrid Form Only)",
+            "desc": "Melee Weapon Attack +4 to hit, reach 5 ft., one target. 1 piercing damage in raven form, or 4 (1d4 + 2) piercing damage in hybrid form. If the target is humanoid, it must succeed on a 10 Constitution saving throw or be cursed with wereraven Player Characters as Lycanthropes."
+          },
+          {
+            "name": "Shortsword (Human or Hybrid Form Only)",
+            "desc": "Melee Weapon Attack +4 to hit, reach 5 ft., one target. 5 (1d6 + 2) piercing damage."
+          },
+          {
+            "name": "Hand Crossbow (Human or Hybrid Form Only)",
+            "desc": "Ranged Weapon Attack +4 to hit, range 30/120 ft., one target. 5 (1d6 + 2) piercing damage."
+          }
+        ],
+        "bonus_actions": [],
+        "reactions": [],
+        "legendary_actions": [],
+        "mythic_actions": [],
+        "spells": [],
+        "spellsNotes": ""
+      }
+    ],
+    [
+      "Werewolf",
+      {
+        "image": null,
+        "bestiary": true,
+        "name": "Werewolf",
+        "source": [
+          "Monster Manual"
+        ],
+        "type": "humanoid",
+        "subtype": "human, shapechanger",
+        "size": "Medium",
+        "alignment": "chaotic evil",
+        "hp": 58,
+        "hit_dice": "9d8 + 18",
+        "ac": "11",
+        "speed": "30 ft. (40 ft. in wolf form)",
+        "stats": [
+          15,
+          13,
+          14,
+          10,
+          11,
+          10
+        ],
+        "damage_immunities": "bludgeoning, piercing, slashing from nonmagical attacks that aren't silvered",
+        "damage_resistances": "",
+        "damage_vulnerabilities": "",
+        "condition_immunities": "",
+        "saves": [],
+        "skillsaves": [
+          {
+            "perception": "4"
+          },
+          {
+            "stealth": "3"
+          }
+        ],
+        "senses": "passive Perception 14",
+        "languages": "Common (can't speak in wolf form)",
+        "cr": "3",
+        "traits": [
+          {
+            "name": "Shapechanger",
+            "desc": "The werewolf can use its action to polymorph into a wolf-humanoid hybrid or into a wolf, or back into its true form, which is humanoid. Its statistics, other than its AC, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies."
+          },
+          {
+            "name": "Keen Hearing and Smell",
+            "desc": "The werewolf has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+          }
+        ],
+        "actions": [
+          {
+            "name": "Multiattack (Humanoid or Hybrid Form Only)",
+            "desc": "The werewolf makes two attacks: two with its spear (humanoid form) or one with its bite and one with its claws (hybrid form)."
+          },
+          {
+            "name": "Bite (Wolf or Hybrid Form Only)",
+            "desc": "Melee Weapon Attack +4 to hit, reach 5 ft., one target. 6 (1d8 + 2) piercing damage. If the target is a humanoid, it must succeed on a 12 Constitution saving throw or be cursed with werewolf Player Characters as Lycanthropes."
+          },
+          {
+            "name": "Claws (Hybrid Form Only)",
+            "desc": "Melee Weapon Attack +4 to hit, reach 5 ft., one creature. 7 (2d4 + 2) slashing damage."
+          },
+          {
+            "name": "Spear (Humanoid Form Only)",
+            "desc": "Melee / Ranged Weapon Attack +4 to hit, reach 5 ft. or range 20/60 ft., one creature. 5 (1d6 + 2) piercing damage, or 6 (1d8 + 2) piercing damage if used with two hands to make a melee attack."
+          }
+        ],
+        "bonus_actions": [],
+        "reactions": [],
+        "legendary_actions": [],
+        "mythic_actions": [],
+        "spells": [],
+        "spellsNotes": ""
+      }
+    ],
+    [
+      "Will-o'-Wisp",
+      {
+        "image": null,
+        "bestiary": true,
+        "name": "Will-o'-Wisp",
+        "source": [
+          "Monster Manual"
+        ],
+        "type": "undead",
+        "size": "Tiny",
+        "alignment": "chaotic evil",
+        "hp": 22,
+        "hit_dice": "9d4",
+        "ac": 19,
+        "speed": "0 ft., fly 50 ft. (hover)",
+        "stats": [
+          1,
+          28,
+          10,
+          13,
+          14,
+          11
+        ],
+        "damage_immunities": "lightning, poison",
+        "damage_resistances": "acid, cold, fire, necrotic, thunder, bludgeoning, piercing, slashing from nonmagical attacks",
+        "damage_vulnerabilities": "",
+        "condition_immunities": "exhaustion, grappled, paralyzed, poisoned, prone, restrained, unconscious",
+        "saves": [],
+        "skillsaves": [],
+        "senses": "darkvision 120 ft., passive Perception 12",
+        "languages": "the languages it knew in life",
+        "cr": "2",
+        "traits": [
+          {
+            "name": "Consume Life",
+            "desc": "As a bonus action, the will-o'-wisp can target one creature it can see within 5 feet of it that has 0 hit points and is still alive. The target must succeed on a 10 Constitution saving throw against this magic or die. If the target dies, the will-o'-wisp regains 10 (3d6) hit points."
+          },
+          {
+            "name": "Ephemeral",
+            "desc": "The will-o'-wisp can't wear or carry anything."
+          },
+          {
+            "name": "Incorporeal Movement",
+            "desc": "The will-o'-wisp can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
+          },
+          {
+            "name": "Variable Illumination",
+            "desc": "The will-o'-wisp sheds bright light in a 5 to 20-foot radius and dim light for an additional number of ft. equal to the chosen radius. The will-o'-wisp can alter the radius as a bonus action."
+          }
+        ],
+        "actions": [
+          {
+            "name": "Shock",
+            "desc": "Melee Spell Attack +4 to hit, reach 5 ft., one creature. 9 (2d8) lightning damage."
+          },
+          {
+            "name": "Invisibility",
+            "desc": "The will-o'-wisp and its light magically become invisible until it attacks or uses its Consume Life, or until its {@status concentration} ends (as if {@status concentration||concentrating} on a spell)."
+          }
+        ],
+        "bonus_actions": [],
+        "reactions": [],
+        "legendary_actions": [],
+        "mythic_actions": [],
+        "spells": [],
+        "spellsNotes": ""
+      }
+    ],
+    [
+      "Wolf",
+      {
+        "image": null,
+        "bestiary": true,
+        "name": "Wolf",
+        "source": [
+          "Monster Manual"
+        ],
+        "type": "beast",
+        "size": "Medium",
+        "alignment": "unaligned",
+        "hp": 11,
+        "hit_dice": "2d8 + 2",
+        "ac": "13 (natural armor)",
+        "speed": "40 ft.",
+        "stats": [
+          12,
+          15,
+          12,
+          3,
+          12,
+          6
+        ],
+        "damage_immunities": "",
+        "damage_resistances": "",
+        "damage_vulnerabilities": "",
+        "condition_immunities": "",
+        "saves": [],
+        "skillsaves": [
+          {
+            "perception": "3"
+          },
+          {
+            "stealth": "4"
+          }
+        ],
+        "senses": "passive Perception 13",
+        "languages": "",
+        "cr": "1/4",
+        "traits": [
+          {
+            "name": "Keen Hearing and Smell",
+            "desc": "The wolf has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+          },
+          {
+            "name": "Pack Tactics",
+            "desc": "The wolf has advantage on an attack roll against a creature if at least one of the wolf's allies is within 5 feet of the creature and the ally isn't incapacitated."
+          }
+        ],
+        "actions": [
+          {
+            "name": "Bite",
+            "desc": "Melee Weapon Attack +4 to hit, reach 5 ft., one target. 7 (2d4 + 2) piercing damage. If the target is a creature, it must succeed on a 11 Strength saving throw or be knocked prone."
+          }
+        ],
+        "bonus_actions": [],
+        "reactions": [],
+        "legendary_actions": [],
+        "mythic_actions": [],
+        "spells": [],
+        "spellsNotes": ""
+      }
+    ],
+    [
+      "Zombie",
+      {
+        "image": null,
+        "bestiary": true,
+        "name": "Zombie",
+        "source": [
+          "Monster Manual"
+        ],
+        "type": "undead",
+        "size": "Medium",
+        "alignment": "neutral evil",
+        "hp": 22,
+        "hit_dice": "3d8 + 9",
+        "ac": 8,
+        "speed": "20 ft.",
+        "stats": [
+          13,
+          6,
+          16,
+          3,
+          6,
+          5
+        ],
+        "damage_immunities": "poison",
+        "damage_resistances": "",
+        "damage_vulnerabilities": "",
+        "condition_immunities": "poisoned",
+        "saves": [
+          {
+            "wisdom": "0"
+          }
+        ],
+        "skillsaves": [],
+        "senses": "darkvision 60 ft., passive Perception 8",
+        "languages": "understands all languages it spoke in life but can't speak",
+        "cr": "1/4",
+        "traits": [
+          {
+            "name": "Undead Fortitude",
+            "desc": "If damage reduces the zombie to 0 hit points, it must make a Constitution saving throw with a DC of 5 + the damage taken, unless the damage is radiant or from a critical hit. On a success, the zombie drops to 1 hit point instead."
+          }
+        ],
+        "actions": [
+          {
+            "name": "Slam",
+            "desc": "Melee Weapon Attack +3 to hit, reach 5 ft., one target. 4 (1d6 + 1) bludgeoning damage."
+          }
+        ],
+        "bonus_actions": [],
+        "reactions": [],
+        "legendary_actions": [],
+        "mythic_actions": [],
+        "spells": [],
+        "spellsNotes": ""
+      }
+    ]
+  ],
+  "defaultLayouts": {
+    "b8ab3ae89a0a": {
+      "blocks": [
+        {
+          "type": "inline",
+          "id": "e9b8483aeafa",
+          "properties": [],
+          "nested": [
+            {
+              "type": "property",
+              "id": "2b596a6919fb",
+              "properties": [
+                "name"
+              ],
+              "fallback": "-",
+              "markdown": true,
+              "dice": false,
+              "conditioned": true,
+              "display": " "
+            },
+            {
+              "type": "ifelse",
+              "id": "badbdb298988",
+              "conditions": [
+                {
+                  "nested": [
+                    {
+                      "type": "group",
+                      "id": "990a4a988ae8",
+                      "properties": [],
+                      "nested": [
+                        {
+                          "type": "inline",
+                          "id": "499aea6a9aca",
+                          "properties": [],
+                          "nested": [
+                            {
+                              "type": "action",
+                              "id": "8a6a7a499b78",
+                              "icon": "sword",
+                              "callback": "(async() => {\n  if (!InitiativeTracker.plugin.view) {\n    await InitiativeTracker.plugin.addTrackerView();\n  }\n  InitiativeTracker.newEncounter({\n    roll: true,\n    creatures: [monster]\n  });\n  if (InitiativeTracker.plugin.view) {\n    InitiativeTracker.plugin\n      .app\n      .workspace\n      .revealLeaf(InitiativeTracker.plugin.view.leaf);\n  }\n})();"
+                            },
+                            {
+                              "type": "action",
+                              "id": "fbea380b09b9",
+                              "icon": "plus-with-circle",
+                              "callback": "(async() => {\n  if (!InitiativeTracker.plugin.view) {\n    await InitiativeTracker.plugin.addTrackerView();\n  }\n  InitiativeTracker.addCreatures([monster]);\n  if (InitiativeTracker.plugin.view) {\n    InitiativeTracker.plugin\n      .app\n      .workspace\n      .revealLeaf(InitiativeTracker.plugin.view.leaf);\n  }\n})();"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "condition": "return plugin.app.plugins.enabledPlugins.has(\"initiative-tracker\");\n"
+                }
+              ]
+            },
+            {
+              "type": "property",
+              "id": "98389a48f808",
+              "properties": [
+                "level"
+              ],
+              "fallback": "-",
+              "display": " ",
+              "conditioned": true,
+              "markdown": true,
+              "dice": false
+            }
+          ],
+          "hasRule": true
+        },
+        {
+          "type": "group",
+          "id": "4b3a6809a938",
+          "properties": [],
+          "nested": [
+            {
+              "type": "property",
+              "id": "0979a989583a",
+              "properties": [],
+              "fallback": "-",
+              "callback": "const traits = []\nif (monster.rarity && monster.rarity.toLowerCase() !== \"common\") {\n  traits.push(`<span class=\"rarity ${monster.rarity.toLowerCase()}\">${monster.rarity}</span>`);\n}\n\nif (monster.alignment) {\n  traits.push(`<span class=alignment>${monster.alignment}</span>`);\n}\nif (monster.size) {\n  traits.push(`<span class=size>${monster.size}</span>`);\n}\n\nif (monster.traits) {\n  traits.push(...monster.traits);\n}\n\nreturn traits ? (\"- \" + traits.join(\"\\n- \")) : \"\";",
+              "conditioned": true,
+              "display": ""
+            }
+          ],
+          "hasRule": true,
+          "cls": "pf2e-traits"
+        },
+        {
+          "type": "group",
+          "id": "5999ea79ca3b",
+          "properties": [],
+          "nested": [
+            {
+              "type": "inline",
+              "id": "881859197838",
+              "properties": [],
+              "nested": [
+                {
+                  "type": "property",
+                  "id": "4ad9f92ab8f8",
+                  "properties": [
+                    "modifier"
+                  ],
+                  "fallback": "-",
+                  "display": "Perception",
+                  "conditioned": false,
+                  "dice": false,
+                  "diceCallback": "const num = (property < 0 ? \"-\" : \"+\") + Math.abs(property);\nreturn [num, \" (\", { text: \"1d20\"+num }, \")\"];",
+                  "callback": "return (monster.modifier < 0 ? \"-\" : \"+\") + Math.abs(monster.modifier);"
+                },
+                {
+                  "type": "property",
+                  "id": "8bd82998dadb",
+                  "properties": [
+                    "senses"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "display": ""
+                }
+              ],
+              "cls": "oneline",
+              "conditioned": true
+            },
+            {
+              "type": "property",
+              "id": "ba28f9384918",
+              "properties": [
+                "languages"
+              ],
+              "fallback": "-",
+              "display": "Language",
+              "conditioned": true,
+              "markdown": true
+            },
+            {
+              "type": "saves",
+              "id": "6a2b78099b0b",
+              "properties": [
+                "skills"
+              ],
+              "fallback": "-",
+              "display": "Skills",
+              "conditioned": true,
+              "dice": true,
+              "callback": "const keys = [...Object.keys(property)];\nconst name = keys.shift();\n\nif (name === \"note\") {\n  return {note: property.note};\n}\n\nvar note;\nvar stats = [];\nfor (const key of keys) {\n  if (key === \"note\") {\n    note = property[key];\n  } else {\n    const sign = property[key] < 0 ? \"-\" : \"+\";\n    const num = Math.abs(property[key]);\n    stats.push(`(${sign}${num} ${key})`);\n  }\n}\n\nif (stats.length == 0 && !note) {\n  return property;\n}\n\nstats.unshift(\n  (property[name] < 0 ? \"-\" : \"+\") +\n  Math.abs(property[name]));\nconst parts = [stats.join(\" \")];\nif (note) {\n  parts.push(note);\n}\nreturn {[name]: parts.join(\", \")};"
+            },
+            {
+              "type": "saves",
+              "id": "b82b0a1a9969",
+              "properties": [
+                "attributes"
+              ],
+              "fallback": "-",
+              "conditioned": true,
+              "display": ""
+            },
+            {
+              "type": "property",
+              "id": "1b6a98ba4888",
+              "properties": [
+                "items"
+              ],
+              "fallback": "-",
+              "display": "Items",
+              "conditioned": true
+            },
+            {
+              "type": "traits",
+              "id": "e96ba9d8a80a",
+              "properties": [
+                "abilities_top"
+              ],
+              "fallback": "-",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "heading": "  ",
+              "hasRule": false
+            }
+          ],
+          "hasRule": true
+        },
+        {
+          "type": "group",
+          "id": "faaa08993a98",
+          "properties": [],
+          "nested": [
+            {
+              "type": "inline",
+              "id": "3a5ab84a2b89",
+              "properties": [],
+              "nested": [
+                {
+                  "type": "inline",
+                  "id": "cb6a7809aa2b",
+                  "properties": [],
+                  "nested": [
+                    {
+                      "type": "property",
+                      "id": "6b0b0bda0a7a",
+                      "properties": [
+                        "ac"
+                      ],
+                      "fallback": "-",
+                      "display": "AC"
+                    },
+                    {
+                      "type": "property",
+                      "id": "0908aaab3b1b",
+                      "properties": [
+                        "acNote"
+                      ],
+                      "fallback": "-",
+                      "conditioned": true,
+                      "display": ""
+                    }
+                  ],
+                  "cls": "withnote",
+                  "conditioned": true
+                },
+                {
+                  "type": "saves",
+                  "id": "9999386a58ea",
+                  "properties": [
+                    "saves"
+                  ],
+                  "fallback": "-",
+                  "dice": true,
+                  "display": "",
+                  "conditioned": true,
+                  "callback": "const keys = [...Object.keys(property)];\nconst name = keys.shift();\n\nif (name === \"note\") {\n  return {note: property.note};\n}\n\nvar note;\nvar stats = [];\nfor (const key of keys) {\n  if (key === \"note\") {\n    note = property[key];\n  } else {\n    const sign = property[key] < 0 ? \"-\" : \"+\";\n    const num = Math.abs(property[key]);\n    stats.push(`(${sign}${num} ${key})`);\n  }\n}\n\nif (stats.length == 0 && !note) {\n  return property;\n}\n\nstats.unshift(\n  (property[name] < 0 ? \"-\" : \"+\") +\n  Math.abs(property[name]));\nconst parts = [stats.join(\" \")];\nif (note) {\n  parts.push(note);\n}\nreturn {[name]: parts.join(\", \")};"
+                }
+              ],
+              "cls": "oneline",
+              "conditioned": true
+            },
+            {
+              "type": "inline",
+              "id": "ea29d9ea5aa8",
+              "properties": [],
+              "nested": [
+                {
+                  "type": "inline",
+                  "id": "39584be95ae9",
+                  "properties": [],
+                  "nested": [
+                    {
+                      "type": "property",
+                      "id": "bb6989092939",
+                      "properties": [
+                        "hp"
+                      ],
+                      "fallback": "-",
+                      "display": "HP"
+                    },
+                    {
+                      "type": "property",
+                      "id": "b9fa1a89c8d9",
+                      "properties": [
+                        "hpNote"
+                      ],
+                      "fallback": "-",
+                      "doNotAddClass": false,
+                      "conditioned": true,
+                      "display": ""
+                    }
+                  ],
+                  "cls": "withnote",
+                  "conditioned": true
+                },
+                {
+                  "type": "property",
+                  "id": "4bbaa9380a9b",
+                  "properties": [
+                    "hardness"
+                  ],
+                  "fallback": "-",
+                  "display": "Hardness",
+                  "conditioned": true
+                },
+                {
+                  "type": "property",
+                  "id": "0a8ac8d96bba",
+                  "properties": [
+                    "immunities"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "display": "Immunities"
+                },
+                {
+                  "type": "property",
+                  "id": "78689b6b6b79",
+                  "properties": [
+                    "weaknesses"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "display": "Weaknesses"
+                },
+                {
+                  "type": "property",
+                  "id": "8b7a3b89fa59",
+                  "properties": [
+                    "resistances"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "display": "Resistances"
+                }
+              ],
+              "cls": "oneline",
+              "conditioned": true
+            },
+            {
+              "type": "traits",
+              "id": "ca2bf968987b",
+              "properties": [
+                "abilities_mid"
+              ],
+              "fallback": "-",
+              "heading": "",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "hasRule": false
+            }
+          ],
+          "hasRule": true
+        },
+        {
+          "type": "group",
+          "id": "cbeabaf93b58",
+          "properties": [],
+          "nested": [
+            {
+              "type": "property",
+              "id": "0b4809ba0b29",
+              "properties": [
+                "speed"
+              ],
+              "fallback": "-",
+              "display": "Speed",
+              "conditioned": true,
+              "markdown": true,
+              "dice": false
+            },
+            {
+              "type": "traits",
+              "id": "882bc9aa0898",
+              "properties": [
+                "attacks"
+              ],
+              "fallback": "-",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "headingProp": false,
+              "heading": "",
+              "callback": "var s = \"\";\nif (property.bonus) {\n  s += (property.bonus < 0 ? \"-\" : \"+\") + Math.abs(property.bonus);\n}\nif (property.desc) {\n  s += \" \" + property.desc\n}\nif (property.damage) {\n  s += \", __Damage__ \" + property.damage\n}\nreturn s"
+            },
+            {
+              "type": "traits",
+              "id": "faeafb7b6b1b",
+              "properties": [
+                "spellcasting"
+              ],
+              "fallback": "-",
+              "conditioned": true,
+              "dice": true
+            },
+            {
+              "type": "traits",
+              "id": "aacb399a3b58",
+              "properties": [
+                "abilities_bot"
+              ],
+              "fallback": "-",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "hasRule": false
+            }
+          ],
+          "hasRule": true
+        },
+        {
+          "type": "text",
+          "id": "1b195a894b58",
+          "properties": [
+            "token"
+          ],
+          "text": null,
+          "fallback": "",
+          "heading": "Show to Players",
+          "conditioned": true,
+          "markdown": true
+        },
+        {
+          "type": "image",
+          "id": "1bba89582b29",
+          "properties": [
+            "token"
+          ],
+          "fallback": "",
+          "conditioned": true,
+          "hasRule": true
+        },
+        {
+          "type": "property",
+          "id": "88e97a485b79",
+          "properties": [
+            "sourcebook"
+          ],
+          "fallback": "-",
+          "conditioned": true,
+          "markdown": true,
+          "dice": false,
+          "display": " Source:"
+        }
+      ],
+      "name": "Pathfinder 2e Creature Layout",
+      "id": "b8ab3ae89a0a",
+      "diceParsing": [
+        {
+          "regex": "(\\s|^)(\\d+d\\d+(?:\\s*[+-]\\s*\\d+)?)(\\W|$)",
+          "parser": "const [, before, text, after] = matches;\nreturn [before + text, \" (\", { text }, \")\", after];",
+          "id": "4a79397b896a",
+          "desc": "1d6+10"
+        },
+        {
+          "regex": "(^|\\s)([+-]\\d+)(\\W|$)(?!status|bonus)",
+          "parser": "let [, before, bonus, after] = matches;\nreturn [\n  before + bonus,\n  \" (\", { text: \"1d20\" + bonus }, \")\",\n  after\n];",
+          "id": "8bb8fbbb0869",
+          "desc": "+15"
+        }
+      ],
+      "edited": true,
+      "removed": false
+    }
+  },
   "layouts": [],
   "default": "basic-5e-layout",
   "useDice": true,
