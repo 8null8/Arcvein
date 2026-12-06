@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "1-DM Toolkit/DnD5e-SideScreen-2024.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "DnD5e-SideScreen-2024"
             }
           }
         ]
@@ -112,7 +112,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 370.5
+    "width": 200
   },
   "right": {
     "id": "4376769ea3073bd6",
@@ -128,7 +128,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "1-DM Toolkit/DnD5e-DM Screen-2014.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,6 +190,54 @@
               "icon": "srt-ribbon",
               "title": "Solo RPG Toolkit"
             }
+          },
+          {
+            "id": "b1302f047a66ab39",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "1-DM Toolkit/DnD5e-SideScreen-2024.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "3e7dfa12fbf808e6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "1-DM Toolkit/DnD5e-SideScreen-2024.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "0cc2fd00eb07be88",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
           }
         ],
         "currentTab": 3
@@ -224,8 +272,13 @@
       "modalforms:Edit forms": false
     }
   },
-  "active": "7f5c155d04d38141",
+  "active": "2911de48d50d504c",
   "lastOpenFiles": [
+    "1-DM Toolkit/DnD5e-DM Screen-2024.md",
+    "1-DM Toolkit/DnD5e-DM Screen-2014.md",
+    "1-DM Toolkit/DnD5e-SideScreen-2014.md",
+    "1-DM Toolkit/DnD5e-SideScreen-2024.md",
+    "rEADME.md",
     "3-Mechanics/CLI/vehicles/token/apparatus-of-kwalish-xdmg.webp",
     "3-Mechanics/CLI/vehicles/img/apparatus-of-kwalish.webp",
     "3-Mechanics/CLI/vehicles/vehicles.md",
@@ -252,16 +305,11 @@
     "3-Mechanics/CLI/traps-hazards/razorvine-xdmg.md",
     "3-Mechanics/CLI/traps-hazards/poisonous-gas-xdmg.md",
     "3-Mechanics/CLI/traps-hazards/poisoned-darts-xdmg.md",
-    "3-Mechanics/CLI/traps-hazards/spiked-pit-xdmg.md",
-    "3-Mechanics/CLI/traps-hazards/fire-casting-statue-xdmg.md",
-    "3-Mechanics/CLI/traps-hazards/fireball-fungus-xdmg.md",
-    "3-Mechanics/CLI/traps-hazards/vicious-vine-xdmg.md",
     "3-Mechanics/CLI/spells/img/silent-image.webp",
     "3-Mechanics/CLI/spells/img/chromatic-orb.webp",
     "3-Mechanics/CLI/spells/img/hunger-of-hadar.webp",
     "3-Mechanics/CLI/spells/img/phantom-steed.webp",
     "3-Mechanics/CLI/spells/img/shapechange.webp",
-    "3-Mechanics/CLI/spells/img/mordenkainens-magnificent-mansion.webp",
     "3-Mechanics/CLI/vehicles/token",
     "3-Mechanics/CLI/vehicles/img",
     "3-Mechanics/CLI/vehicles",
